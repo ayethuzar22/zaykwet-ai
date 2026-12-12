@@ -1,0 +1,6 @@
+transformers==4.57.3
+soundfile
+scipy
+jiwer
+numpy
+sentencepiece

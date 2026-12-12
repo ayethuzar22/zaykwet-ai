@@ -1,0 +1,38 @@
+[
+  {
+    "comment_id": "001",
+    "customer": "Moe Moe",
+    "code": "C21",
+    "quantity": 1,
+    "unit_price": 3500,
+    "total": 3500,
+    "status": "EXPERIMENTAL_MATCH"
+  },
+  {
+    "comment_id": "002",
+    "customer": "La Min",
+    "code": "C22",
+    "quantity": 2,
+    "unit_price": 35000,
+    "total": 70000,
+    "status": "EXPERIMENTAL_MATCH"
+  },
+  {
+    "comment_id": "003",
+    "customer": "Aye Aye",
+    "code": null,
+    "quantity": null,
+    "unit_price": null,
+    "total": null,
+    "status": "CODE_REQUIRED"
+  },
+  {
+    "comment_id": "004",
+    "customer": "Su Su",
+    "code": null,
+    "quantity": null,
+    "unit_price": null,
+    "total": null,
+    "status": "INQUIRY"
+  }
+]

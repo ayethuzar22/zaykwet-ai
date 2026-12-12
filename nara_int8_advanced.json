@@ -1,0 +1,131 @@
+{
+  "audio": "D:\\LiveSale\\test_audio.wav",
+  "duration": 26.47075,
+  "summaries": {
+    "int8": {
+      "single_run_prices": [],
+      "automatic_prices": [],
+      "evidence": {},
+      "successful_processing_seconds": 60.421,
+      "failed_runs": 0,
+      "evaluation": {
+        "predicted": [],
+        "expected": [
+          3500,
+          35000
+        ],
+        "missing": [
+          3500,
+          35000
+        ],
+        "unexpected": [],
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false
+      },
+      "single_run_evaluation": {
+        "predicted": [],
+        "expected": [
+          3500,
+          35000
+        ],
+        "missing": [
+          3500,
+          35000
+        ],
+        "unexpected": [],
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_match": false
+      }
+    }
+  },
+  "recognition_runs": [
+    {
+      "precision": "int8",
+      "kind": "full",
+      "start": 0.0,
+      "end": 26.471,
+      "text": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ ၃၅ ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့ နောက်ပစ္စည်ခုပြရမယ်နော်။ ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေး ရမယ်သည် Brown brown နဲ့ ဒီ blog နဲ့ပေါ့နော်။",
+      "seconds": 20.831,
+      "normalized": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ 35 ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့ နောက်ပစ္စည်ခုပြရမယ်နော်။ ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေး ရမယ်သည် Brown brown နဲ့ ဒီ blog နဲ့ပေါ့နော်။",
+      "candidates": [],
+      "accepted": [],
+      "incomplete_numbers": [
+        {
+          "number": 35,
+          "status": "UNIT_MISSING",
+          "surface": "ဈေးနှုန်းကကျတော့ 35"
+        }
+      ]
+    },
+    {
+      "precision": "int8",
+      "kind": "window",
+      "start": 0.0,
+      "end": 8.0,
+      "text": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ ၃၅ ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့ နောက်ပစ္စည်ခုပြရမယ်နော်။",
+      "seconds": 9.069,
+      "normalized": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ 35 ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့ နောက်ပစ္စည်ခုပြရမယ်နော်။",
+      "candidates": [],
+      "accepted": [],
+      "incomplete_numbers": [
+        {
+          "number": 35,
+          "status": "UNIT_MISSING",
+          "surface": "ဈေးနှုန်းကကျတော့ 35"
+        }
+      ]
+    },
+    {
+      "precision": "int8",
+      "kind": "window",
+      "start": 5.0,
+      "end": 13.0,
+      "text": "အပ ခုပြရမယ်နော်။",
+      "seconds": 7.998,
+      "normalized": "အပ ခုပြရမယ်နော်။",
+      "candidates": [],
+      "accepted": [],
+      "incomplete_numbers": []
+    },
+    {
+      "precision": "int8",
+      "kind": "window",
+      "start": 10.0,
+      "end": 18.0,
+      "text": "ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေး ဖြစ်ပါတယ်။",
+      "seconds": 7.454,
+      "normalized": "ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေး ဖြစ်ပါတယ်။",
+      "candidates": [],
+      "accepted": [],
+      "incomplete_numbers": []
+    },
+    {
+      "precision": "int8",
+      "kind": "window",
+      "start": 15.0,
+      "end": 23.0,
+      "text": "စိတ်ထုတ် ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေးရမ်သည်",
+      "seconds": 8.861,
+      "normalized": "စိတ်ထုတ် ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေးရမ်သည်",
+      "candidates": [],
+      "accepted": [],
+      "incomplete_numbers": []
+    },
+    {
+      "precision": "int8",
+      "kind": "window",
+      "start": 20.0,
+      "end": 26.471,
+      "text": "brown brown နဲ့ ဒီ blog နဲ့ပေါ့နော်။",
+      "seconds": 6.208,
+      "normalized": "brown brown နဲ့ ဒီ blog နဲ့ပေါ့နော်။",
+      "candidates": [],
+      "accepted": [],
+      "incomplete_numbers": []
+    }
+  ]
+}

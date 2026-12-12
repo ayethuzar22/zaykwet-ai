@@ -1,0 +1,15 @@
+ZayKwet AI - Myanmar ASR Benchmark
+
+Model: whisper-myanmar-small
+Language: my
+Audio duration: 26.47s
+Model load time: 1.46s
+Inference time: 14.43s
+Total time: 15.89s
+Real-time factor: 0.545
+
+Timestamped transcript:
+[0.00s - 26.46s] လော့ သူရဲ့ ဆေးနှုန်းကကြတော့ သုံးတော့ ငါရဲပေးဘူး ရိုးဆိုး တစ်လုံး နဲ့ မှန်းခဲ့ပေးပါ �
+
+Full transcript:
+လော့ သူရဲ့ ဆေးနှုန်းကကြတော့ သုံးတော့ ငါရဲပေးဘူး ရိုးဆိုး တစ်လုံး နဲ့ မှန်းခဲ့ပေးပါ �

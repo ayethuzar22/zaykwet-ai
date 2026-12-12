@@ -1,0 +1,1913 @@
+{
+  "jit_seconds": 0.9033972999895923,
+  "continuous": true,
+  "duration": 26.47075,
+  "load_seconds": 2.4306584000005387,
+  "processing_seconds": 51.77745270000014,
+  "rtf": 1.9560251485129867,
+  "acoustic_calls": 13,
+  "scan_windows": 7,
+  "events": [],
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ ၃၅ ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "ranked": [
+            {
+              "price": 90000,
+              "phrase": "ကိုးသောင်း",
+              "score": -2.252000904083252,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 9000,
+              "phrase": "ကိုးထောင်",
+              "score": -2.5262109438578286,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 900,
+              "phrase": "ကိုးရာ",
+              "score": -2.628211418787638,
+              "frame_start": 119,
+              "frame_end": 130
+            },
+            {
+              "price": 900000,
+              "phrase": "ကိုးသိန်း",
+              "score": -2.6558942794799805,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 70000,
+              "phrase": "ခုနစ်သောင်း",
+              "score": -3.3020594770258125,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 400,
+              "phrase": "လေးရာ",
+              "score": -3.4153818130493163,
+              "frame_start": 238,
+              "frame_end": 244
+            },
+            {
+              "price": 3500,
+              "phrase": "သုံးထောင်ငါးရာ",
+              "score": -3.453349845749991,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 400000,
+              "phrase": "လေးသိန်း",
+              "score": -3.5949689745903015,
+              "frame_start": 31,
+              "frame_end": 47
+            },
+            {
+              "price": 7000,
+              "phrase": "ခုနစ်ထောင်",
+              "score": -3.6538543701171875,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 95000,
+              "phrase": "ကိုးသောင်းခွဲ",
+              "score": -3.7011070251464844,
+              "frame_start": 119,
+              "frame_end": 137
+            },
+            {
+              "price": 100,
+              "phrase": "တစ်ရာ",
+              "score": -3.7292913436889648,
+              "frame_start": 167,
+              "frame_end": 176
+            },
+            {
+              "price": 10000,
+              "phrase": "တစ်သောင်း",
+              "score": -3.764398627811008,
+              "frame_start": 122,
+              "frame_end": 133
+            },
+            {
+              "price": 700000,
+              "phrase": "ခုနစ်သိန်း",
+              "score": -3.770569372177124,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 30000,
+              "phrase": "သုံးသောင်း",
+              "score": -3.8421370506286623,
+              "frame_start": 119,
+              "frame_end": 133
+            },
+            {
+              "price": 30500,
+              "phrase": "သုံးသောင်းငါးရာ",
+              "score": -3.8798937956492106,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 20000,
+              "phrase": "နှစ်သောင်း",
+              "score": -3.882278490066528,
+              "frame_start": 122,
+              "frame_end": 133
+            },
+            {
+              "price": 9500,
+              "phrase": "ကိုးထောင်ခွဲ",
+              "score": -4.027523398399353,
+              "frame_start": 119,
+              "frame_end": 137
+            },
+            {
+              "price": 50000,
+              "phrase": "ငါးသောင်း",
+              "score": -4.052523030175103,
+              "frame_start": 122,
+              "frame_end": 133
+            },
+            {
+              "price": 90500,
+              "phrase": "ကိုးသောင်းငါးရာ",
+              "score": -4.094829527537028,
+              "frame_start": 119,
+              "frame_end": 149
+            },
+            {
+              "price": 300000,
+              "phrase": "သုံးသိန်း",
+              "score": -4.096357769436306,
+              "frame_start": 173,
+              "frame_end": 188
+            },
+            {
+              "price": 1000,
+              "phrase": "တစ်ထောင်",
+              "score": -4.1077306270599365,
+              "frame_start": 4,
+              "frame_end": 14
+            },
+            {
+              "price": 9200,
+              "phrase": "ကိုးထောင်နှစ်ရာ",
+              "score": -4.116744836171468,
+              "frame_start": 119,
+              "frame_end": 149
+            },
+            {
+              "price": 950000,
+              "phrase": "ကိုးသိန်းခွဲ",
+              "score": -4.124785900115967,
+              "frame_start": 119,
+              "frame_end": 137
+            },
+            {
+              "price": 9800,
+              "phrase": "ကိုးထောင်ရှစ်ရာ",
+              "score": -4.183994261423747,
+              "frame_start": 119,
+              "frame_end": 149
+            },
+            {
+              "price": 9900,
+              "phrase": "ကိုးထောင်ကိုးရာ",
+              "score": -4.191506099700928,
+              "frame_start": 119,
+              "frame_end": 149
+            },
+            {
+              "price": 700,
+              "phrase": "ခုနစ်ရာ",
+              "score": -4.224559102739606,
+              "frame_start": 119,
+              "frame_end": 130
+            },
+            {
+              "price": 9400,
+              "phrase": "ကိုးထောင်လေးရာ",
+              "score": -4.250155006136213,
+              "frame_start": 119,
+              "frame_end": 149
+            },
+            {
+              "price": 3400,
+              "phrase": "သုံးထောင်လေးရာ",
+              "score": -4.316514270646231,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 4500,
+              "phrase": "လေးထောင်ငါးရာ",
+              "score": -4.322158208260169,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 5000,
+              "phrase": "ငါးထောင်",
+              "score": -4.3311450481414795,
+              "frame_start": 5,
+              "frame_end": 14
+            },
+            {
+              "price": 2000,
+              "phrase": "နှစ်ထောင်",
+              "score": -4.337630483839247,
+              "frame_start": 122,
+              "frame_end": 133
+            },
+            {
+              "price": 9100,
+              "phrase": "ကိုးထောင်တစ်ရာ",
+              "score": -4.347758769989014,
+              "frame_start": 119,
+              "frame_end": 138
+            },
+            {
+              "price": 600,
+              "phrase": "ခြောက်ရာ",
+              "score": -4.363348960876465,
+              "frame_start": 4,
+              "frame_end": 18
+            },
+            {
+              "price": 9600,
+              "phrase": "ကိုးထောင်ခြောက်ရာ",
+              "score": -4.376343979555018,
+              "frame_start": 119,
+              "frame_end": 149
+            },
+            {
+              "price": 4000,
+              "phrase": "လေးထောင်",
+              "score": -4.390040040016174,
+              "frame_start": 4,
+              "frame_end": 14
+            },
+            {
+              "price": 450000,
+              "phrase": "လေးသိန်းခွဲ",
+              "score": -4.39742508801547,
+              "frame_start": 31,
+              "frame_end": 51
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -4.407828390598297,
+              "frame_start": 122,
+              "frame_end": 133
+            },
+            {
+              "price": 5500,
+              "phrase": "ငါးထောင်ငါးရာ",
+              "score": -4.411040434470544,
+              "frame_start": 77,
+              "frame_end": 96
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 5.792944500004523,
+      "timing": {
+        "acoustic": 1.4674692999979015,
+        "general": 0.7595005000039237,
+        "rescore": 1.1156836000009207,
+        "recovery_calls": 1,
+        "spot": 2.4502732999972068
+      }
+    },
+    {
+      "start": 4.0,
+      "end": 10.0,
+      "text": "ပန် လေးလို့ နောက်ပစ် အခုပြနော်။",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 4.0,
+          "end": 10.0,
+          "ranked": [
+            {
+              "price": 90000,
+              "phrase": "ကိုးသောင်း",
+              "score": -1.5232198715209961,
+              "frame_start": 45,
+              "frame_end": 127
+            },
+            {
+              "price": 400,
+              "phrase": "လေးရာ",
+              "score": -1.6874240398406983,
+              "frame_start": 7,
+              "frame_end": 27
+            },
+            {
+              "price": 400000,
+              "phrase": "လေးသိန်း",
+              "score": -1.6996228694915771,
+              "frame_start": 38,
+              "frame_end": 127
+            },
+            {
+              "price": 9100,
+              "phrase": "ကိုးထောင်တစ်ရာ",
+              "score": -1.7605543988091605,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 4000,
+              "phrase": "လေးထောင်",
+              "score": -1.7841579914093018,
+              "frame_start": 38,
+              "frame_end": 126
+            },
+            {
+              "price": 600000,
+              "phrase": "ခြောက်သိန်း",
+              "score": -1.797103383324363,
+              "frame_start": 120,
+              "frame_end": 140
+            },
+            {
+              "price": 40000,
+              "phrase": "လေးသောင်း",
+              "score": -1.8338681326972113,
+              "frame_start": 38,
+              "frame_end": 127
+            },
+            {
+              "price": 9400,
+              "phrase": "ကိုးထောင်လေးရာ",
+              "score": -1.939320683479309,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 9800,
+              "phrase": "ကိုးထောင်ရှစ်ရာ",
+              "score": -1.9412829875946045,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 9700,
+              "phrase": "ကိုးထောင်ခုနစ်ရာ",
+              "score": -2.004620537161827,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 60000,
+              "phrase": "ခြောက်သောင်း",
+              "score": -2.02859095732371,
+              "frame_start": 120,
+              "frame_end": 140
+            },
+            {
+              "price": 9200,
+              "phrase": "ကိုးထောင်နှစ်ရာ",
+              "score": -2.0302407423655193,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 9900,
+              "phrase": "ကိုးထောင်ကိုးရာ",
+              "score": -2.0503183523813884,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 500,
+              "phrase": "ငါးရာ",
+              "score": -2.0951055526733398,
+              "frame_start": 7,
+              "frame_end": 27
+            },
+            {
+              "price": 900000,
+              "phrase": "ကိုးသိန်း",
+              "score": -2.107331885231866,
+              "frame_start": 0,
+              "frame_end": 17
+            },
+            {
+              "price": 500000,
+              "phrase": "ငါးသိန်း",
+              "score": -2.148236095905304,
+              "frame_start": 7,
+              "frame_end": 36
+            },
+            {
+              "price": 9600,
+              "phrase": "ကိုးထောင်ခြောက်ရာ",
+              "score": -2.1686379348530487,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 9300,
+              "phrase": "ကိုးထောင်သုံးရာ",
+              "score": -2.17512796719869,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 200000,
+              "phrase": "နှစ်သိန်း",
+              "score": -2.209994766447279,
+              "frame_start": 120,
+              "frame_end": 140
+            },
+            {
+              "price": 91000,
+              "phrase": "ကိုးသောင်းတစ်ထောင်",
+              "score": -2.2231788635253906,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 200,
+              "phrase": "နှစ်ရာ",
+              "score": -2.2365458806355796,
+              "frame_start": 7,
+              "frame_end": 27
+            },
+            {
+              "price": 95000,
+              "phrase": "ကိုးသောင်းခွဲ",
+              "score": -2.3054609298706055,
+              "frame_start": 45,
+              "frame_end": 139
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -2.3085517585277557,
+              "frame_start": 0,
+              "frame_end": 17
+            },
+            {
+              "price": 9500,
+              "phrase": "ကိုးထောင်ခွဲ",
+              "score": -2.314281702041626,
+              "frame_start": 45,
+              "frame_end": 139
+            },
+            {
+              "price": 90500,
+              "phrase": "ကိုးသောင်းငါးရာ",
+              "score": -2.3831992944081626,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 98000,
+              "phrase": "ကိုးသောင်းရှစ်ထောင်",
+              "score": -2.391952966388903,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 20000,
+              "phrase": "နှစ်သောင်း",
+              "score": -2.4028213739395143,
+              "frame_start": 0,
+              "frame_end": 17
+            },
+            {
+              "price": 5100,
+              "phrase": "ငါးထောင်တစ်ရာ",
+              "score": -2.4521251641787014,
+              "frame_start": 97,
+              "frame_end": 140
+            },
+            {
+              "price": 10000,
+              "phrase": "တစ်သောင်း",
+              "score": -2.455508576499091,
+              "frame_start": 0,
+              "frame_end": 17
+            },
+            {
+              "price": 92000,
+              "phrase": "ကိုးသောင်းနှစ်ထောင်",
+              "score": -2.462182772786994,
+              "frame_start": 45,
+              "frame_end": 140
+            },
+            {
+              "price": 950000,
+              "phrase": "ကိုးသိန်းငါးသောင်း",
+              "score": -2.4673553572760687,
+              "frame_start": 0,
+              "frame_end": 36
+            },
+            {
+              "price": 700000,
+              "phrase": "ခုနစ်သိန်း",
+              "score": -2.473655128479004,
+              "frame_start": 7,
+              "frame_end": 36
+            },
+            {
+              "price": 800000,
+              "phrase": "ရှစ်သိန်း",
+              "score": -2.474168724483914,
+              "frame_start": 0,
+              "frame_end": 17
+            },
+            {
+              "price": 450000,
+              "phrase": "လေးသိန်းငါးသောင်း",
+              "score": -2.4790083240060246,
+              "frame_start": 0,
+              "frame_end": 36
+            },
+            {
+              "price": 650000,
+              "phrase": "ခြောက်သိန်းခွဲ",
+              "score": -2.4932357413428172,
+              "frame_start": 120,
+              "frame_end": 145
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 4.828783399992972,
+      "timing": {
+        "acoustic": 1.474498899988248,
+        "general": 0.5285216999909608,
+        "rescore": 0.7390993000008166,
+        "recovery_calls": 1,
+        "spot": 2.0866398999933153
+      }
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "ဒါတော့",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 8.0,
+          "end": 14.0,
+          "ranked": [
+            {
+              "price": 500,
+              "phrase": "ငါးရာ",
+              "score": -5.803151321411133,
+              "frame_start": 249,
+              "frame_end": 266
+            },
+            {
+              "price": 5000,
+              "phrase": "ငါးထောင်",
+              "score": -6.185324490070343,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 50000,
+              "phrase": "ငါးသောင်း",
+              "score": -6.40304602517022,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 500000,
+              "phrase": "ငါးသိန်း",
+              "score": -6.999241888523102,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 6000,
+              "phrase": "ခြောက်ထောင်",
+              "score": -7.016099409623579,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 600,
+              "phrase": "ခြောက်ရာ",
+              "score": -7.088781774044037,
+              "frame_start": 249,
+              "frame_end": 266
+            },
+            {
+              "price": 60000,
+              "phrase": "ခြောက်သောင်း",
+              "score": -7.110159317652385,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 9000,
+              "phrase": "ကိုးထောင်",
+              "score": -7.169173399607341,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 4000,
+              "phrase": "လေးထောင်",
+              "score": -7.24637633562088,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 90000,
+              "phrase": "ကိုးသောင်း",
+              "score": -7.2667378902435305,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 900,
+              "phrase": "ကိုးရာ",
+              "score": -7.342620213826497,
+              "frame_start": 249,
+              "frame_end": 266
+            },
+            {
+              "price": 40000,
+              "phrase": "လေးသောင်း",
+              "score": -7.346203221215142,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 1000,
+              "phrase": "တစ်ထောင်",
+              "score": -7.472932994365692,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 10000,
+              "phrase": "တစ်သောင်း",
+              "score": -7.547586917877197,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 600000,
+              "phrase": "ခြောက်သိန်း",
+              "score": -7.60803933577104,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 100,
+              "phrase": "တစ်ရာ",
+              "score": -7.863324928283691,
+              "frame_start": 249,
+              "frame_end": 266
+            },
+            {
+              "price": 900000,
+              "phrase": "ကိုးသိန်း",
+              "score": -7.892655531565349,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 3000,
+              "phrase": "သုံးထောင်",
+              "score": -8.051438437567818,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 400000,
+              "phrase": "လေးသိန်း",
+              "score": -8.060293734073639,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 30000,
+              "phrase": "သုံးသောင်း",
+              "score": -8.060776424407958,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 8000,
+              "phrase": "ရှစ်ထောင်",
+              "score": -8.096374670664469,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 80000,
+              "phrase": "ရှစ်သောင်း",
+              "score": -8.101219034194946,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 20000,
+              "phrase": "နှစ်သောင်း",
+              "score": -8.153358888626098,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 2000,
+              "phrase": "နှစ်ထောင်",
+              "score": -8.154307842254639,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -8.286850392818451,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 5500,
+              "phrase": "ငါးထောင်ခွဲ",
+              "score": -8.36730484528975,
+              "frame_start": 249,
+              "frame_end": 274
+            },
+            {
+              "price": 6500,
+              "phrase": "ခြောက်ထောင်ခွဲ",
+              "score": -8.552489348820277,
+              "frame_start": 249,
+              "frame_end": 274
+            },
+            {
+              "price": 55000,
+              "phrase": "ငါးသောင်းခွဲ",
+              "score": -8.576151092847189,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 65000,
+              "phrase": "ခြောက်သောင်းခွဲ",
+              "score": -8.707220713297525,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 300000,
+              "phrase": "သုံးသိန်း",
+              "score": -8.774920569525825,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 800000,
+              "phrase": "ရှစ်သိန်း",
+              "score": -8.819856802622477,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 200000,
+              "phrase": "နှစ်သိန်း",
+              "score": -8.877789974212646,
+              "frame_start": 249,
+              "frame_end": 268
+            },
+            {
+              "price": 9500,
+              "phrase": "ကိုးထောင်ခွဲ",
+              "score": -8.923359831174215,
+              "frame_start": 249,
+              "frame_end": 274
+            },
+            {
+              "price": 550000,
+              "phrase": "ငါးသိန်းခွဲ",
+              "score": -8.959244771437211,
+              "frame_start": 249,
+              "frame_end": 274
+            },
+            {
+              "price": 650000,
+              "phrase": "ခြောက်သိန်းခွဲ",
+              "score": -9.017585005078997,
+              "frame_start": 249,
+              "frame_end": 274
+            },
+            {
+              "price": 6400,
+              "phrase": "ခြောက်ထောင်လေးရာ",
+              "score": -9.178675889968872,
+              "frame_start": 249,
+              "frame_end": 299
+            },
+            {
+              "price": 1500,
+              "phrase": "တစ်ထောင်ခွဲ",
+              "score": -9.303747393868186,
+              "frame_start": 249,
+              "frame_end": 274
+            },
+            {
+              "price": 6100,
+              "phrase": "ခြောက်ထောင်တစ်ရာ",
+              "score": -9.364183962345123,
+              "frame_start": 249,
+              "frame_end": 299
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 4.680543399997987,
+      "timing": {
+        "acoustic": 1.422691500003566,
+        "general": 0.4059463999874424,
+        "rescore": 0.6878096000000369,
+        "recovery_calls": 1,
+        "spot": 2.164085900003556
+      }
+    },
+    {
+      "start": 12.0,
+      "end": 18.0,
+      "text": "ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေး ဖြစ်ပါတယ်။",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 12.0,
+          "end": 18.0,
+          "ranked": [
+            {
+              "price": 400000,
+              "phrase": "လေးသိန်း",
+              "score": -2.6889809668064117,
+              "frame_start": 163,
+              "frame_end": 182
+            },
+            {
+              "price": 800000,
+              "phrase": "ရှစ်သိန်း",
+              "score": -2.923318968878852,
+              "frame_start": 163,
+              "frame_end": 182
+            },
+            {
+              "price": 900000,
+              "phrase": "ကိုးသိန်း",
+              "score": -2.9591507381863065,
+              "frame_start": 163,
+              "frame_end": 182
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -3.039413571357727,
+              "frame_start": 170,
+              "frame_end": 195
+            },
+            {
+              "price": 1000,
+              "phrase": "တစ်ထောင်",
+              "score": -3.151215374469757,
+              "frame_start": 170,
+              "frame_end": 195
+            },
+            {
+              "price": 400,
+              "phrase": "လေးရာ",
+              "score": -3.1716462135314942,
+              "frame_start": 163,
+              "frame_end": 171
+            },
+            {
+              "price": 8000,
+              "phrase": "ရှစ်ထောင်",
+              "score": -3.1822912428114147,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 430000,
+              "phrase": "လေးသိန်းသုံးသောင်း",
+              "score": -3.2571615245607166,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 830000,
+              "phrase": "ရှစ်သိန်းသုံးသောင်း",
+              "score": -3.3382594961869088,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 403000,
+              "phrase": "လေးသိန်းသုံးထောင်",
+              "score": -3.3524480847751392,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 930000,
+              "phrase": "ကိုးသိန်းသုံးသောင်း",
+              "score": -3.3552324395430717,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 630000,
+              "phrase": "ခြောက်သိန်းသုံးသောင်း",
+              "score": -3.4109692119416737,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 130000,
+              "phrase": "တစ်သိန်းသုံးသောင်း",
+              "score": -3.432350370619032,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 803000,
+              "phrase": "ရှစ်သိန်းသုံးထောင်",
+              "score": -3.4327578014797635,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 903000,
+              "phrase": "ကိုးသိန်းသုံးထောင်",
+              "score": -3.4506736861334906,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 300,
+              "phrase": "သုံးရာ",
+              "score": -3.494196097056071,
+              "frame_start": 183,
+              "frame_end": 194
+            },
+            {
+              "price": 900,
+              "phrase": "ကိုးရာ",
+              "score": -3.4964566628138223,
+              "frame_start": 163,
+              "frame_end": 171
+            },
+            {
+              "price": 603000,
+              "phrase": "ခြောက်သိန်းသုံးထောင်",
+              "score": -3.499653172492981,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 230000,
+              "phrase": "နှစ်သိန်းသုံးသောင်း",
+              "score": -3.499829078975477,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 530000,
+              "phrase": "ငါးသိန်းသုံးသောင်း",
+              "score": -3.5212545129987927,
+              "frame_start": 165,
+              "frame_end": 196
+            },
+            {
+              "price": 410000,
+              "phrase": "လေးသိန်းတစ်သောင်း",
+              "score": -3.5231933453503776,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 2000,
+              "phrase": "နှစ်ထောင်",
+              "score": -3.523382584253947,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 103000,
+              "phrase": "တစ်သိန်းသုံးထောင်",
+              "score": -3.5379421570721794,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 440000,
+              "phrase": "လေးသိန်းလေးသောင်း",
+              "score": -3.5518948751337387,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 80000,
+              "phrase": "ရှစ်သောင်း",
+              "score": -3.5935693264007567,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 810000,
+              "phrase": "ရှစ်သိန်းတစ်သောင်း",
+              "score": -3.5940172142452664,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 8400,
+              "phrase": "ရှစ်ထောင်လေးရာ",
+              "score": -3.5999342714037215,
+              "frame_start": 163,
+              "frame_end": 202
+            },
+            {
+              "price": 203000,
+              "phrase": "နှစ်သိန်းသုံးထောင်",
+              "score": -3.6033034722010293,
+              "frame_start": 163,
+              "frame_end": 195
+            },
+            {
+              "price": 910000,
+              "phrase": "ကိုးသိန်းတစ်သောင်း",
+              "score": -3.6119330988989935,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 1400,
+              "phrase": "တစ်ထောင်လေးရာ",
+              "score": -3.61293704693134,
+              "frame_start": 170,
+              "frame_end": 202
+            },
+            {
+              "price": 840000,
+              "phrase": "ရှစ်သိန်းလေးသောင်း",
+              "score": -3.6211242145962186,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 490000,
+              "phrase": "လေးသိန်းကိုးသောင်း",
+              "score": -3.629382093747457,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 330000,
+              "phrase": "သုံးသိန်းသုံးသောင်း",
+              "score": -3.629922352339092,
+              "frame_start": 163,
+              "frame_end": 196
+            },
+            {
+              "price": 503000,
+              "phrase": "ငါးသိန်းသုံးထောင်",
+              "score": -3.632075954886044,
+              "frame_start": 165,
+              "frame_end": 195
+            },
+            {
+              "price": 940000,
+              "phrase": "ကိုးသိန်းလေးသောင်း",
+              "score": -3.6390400992499456,
+              "frame_start": 163,
+              "frame_end": 196
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 9.26324129999557,
+      "timing": {
+        "acoustic": 1.4827230999944732,
+        "general": 0.7210809999960475,
+        "rescore": 1.0908202999999048,
+        "recovery_calls": 1,
+        "spot": 5.968605499991099
+      }
+    },
+    {
+      "start": 16.0,
+      "end": 22.0,
+      "text": "ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေးရမ်သည်။",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 16.0,
+          "end": 22.0,
+          "ranked": [
+            {
+              "price": 400,
+              "phrase": "လေးရာ",
+              "score": -1.3991527557373047,
+              "frame_start": 159,
+              "frame_end": 170
+            },
+            {
+              "price": 400000,
+              "phrase": "လေးသိန်း",
+              "score": -2.7151103615760803,
+              "frame_start": 159,
+              "frame_end": 185
+            },
+            {
+              "price": 800000,
+              "phrase": "ရှစ်သိန်း",
+              "score": -2.8670559459262424,
+              "frame_start": 166,
+              "frame_end": 185
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -2.9262027740478516,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 200000,
+              "phrase": "နှစ်သိန်း",
+              "score": -3.164145204755995,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 40000,
+              "phrase": "လေးသောင်း",
+              "score": -3.24092165629069,
+              "frame_start": 159,
+              "frame_end": 185
+            },
+            {
+              "price": 80000,
+              "phrase": "ရှစ်သောင်း",
+              "score": -3.325091552734375,
+              "frame_start": 166,
+              "frame_end": 185
+            },
+            {
+              "price": 10000,
+              "phrase": "တစ်သောင်း",
+              "score": -3.428559356265598,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 500000,
+              "phrase": "ငါးသိန်း",
+              "score": -3.481585443019867,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 900000,
+              "phrase": "ကိုးသိန်း",
+              "score": -3.5097779168023004,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 20000,
+              "phrase": "နှစ်သောင်း",
+              "score": -3.592471885681152,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 240000,
+              "phrase": "နှစ်သိန်းလေးသောင်း",
+              "score": -3.5965358946058483,
+              "frame_start": 145,
+              "frame_end": 185
+            },
+            {
+              "price": 200,
+              "phrase": "နှစ်ရာ",
+              "score": -3.7619043986002603,
+              "frame_start": 145,
+              "frame_end": 153
+            },
+            {
+              "price": 450000,
+              "phrase": "လေးသိန်းခွဲ",
+              "score": -3.7684338743036445,
+              "frame_start": 159,
+              "frame_end": 183
+            },
+            {
+              "price": 204000,
+              "phrase": "နှစ်သိန်းလေးထောင်",
+              "score": -3.862107893999885,
+              "frame_start": 145,
+              "frame_end": 184
+            },
+            {
+              "price": 300000,
+              "phrase": "သုံးသိန်း",
+              "score": -3.8939468595716686,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 90000,
+              "phrase": "ကိုးသောင်း",
+              "score": -3.903541326522827,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 50000,
+              "phrase": "ငါးသောင်း",
+              "score": -3.922232839796278,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 280000,
+              "phrase": "နှစ်သိန်းရှစ်သောင်း",
+              "score": -4.025862317336233,
+              "frame_start": 145,
+              "frame_end": 185
+            },
+            {
+              "price": 700000,
+              "phrase": "ခုနစ်သိန်း",
+              "score": -4.028881931304932,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 4500,
+              "phrase": "လေးထောင်ခွဲ",
+              "score": -4.180119904604825,
+              "frame_start": 159,
+              "frame_end": 183
+            },
+            {
+              "price": 980000,
+              "phrase": "ကိုးသိန်းရှစ်သောင်း",
+              "score": -4.201209946682579,
+              "frame_start": 151,
+              "frame_end": 185
+            },
+            {
+              "price": 4100,
+              "phrase": "လေးထောင်တစ်ရာ",
+              "score": -4.23096620119535,
+              "frame_start": 159,
+              "frame_end": 187
+            },
+            {
+              "price": 840000,
+              "phrase": "ရှစ်သိန်းလေးသောင်း",
+              "score": -4.231370502048069,
+              "frame_start": 145,
+              "frame_end": 185
+            },
+            {
+              "price": 30000,
+              "phrase": "သုံးသောင်း",
+              "score": -4.249293375015259,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 600000,
+              "phrase": "ခြောက်သိန်း",
+              "score": -4.282404292713512,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 45000,
+              "phrase": "လေးသောင်းခွဲ",
+              "score": -4.308650771776835,
+              "frame_start": 159,
+              "frame_end": 183
+            },
+            {
+              "price": 2400,
+              "phrase": "နှစ်ထောင်လေးရာ",
+              "score": -4.320719378335135,
+              "frame_start": 145,
+              "frame_end": 170
+            },
+            {
+              "price": 70000,
+              "phrase": "ခုနစ်သောင်း",
+              "score": -4.339657393368808,
+              "frame_start": 172,
+              "frame_end": 185
+            },
+            {
+              "price": 4400,
+              "phrase": "လေးထောင်လေးရာ",
+              "score": -4.420305068676289,
+              "frame_start": 159,
+              "frame_end": 187
+            },
+            {
+              "price": 290000,
+              "phrase": "နှစ်သိန်းကိုးသောင်း",
+              "score": -4.454898357391357,
+              "frame_start": 145,
+              "frame_end": 185
+            },
+            {
+              "price": 140000,
+              "phrase": "တစ်သိန်းလေးသောင်း",
+              "score": -4.460653192856732,
+              "frame_start": 148,
+              "frame_end": 185
+            },
+            {
+              "price": 900,
+              "phrase": "ကိုးရာ",
+              "score": -4.48353107770284,
+              "frame_start": 159,
+              "frame_end": 170
+            },
+            {
+              "price": 210000,
+              "phrase": "နှစ်သိန်းတစ်သောင်း",
+              "score": -4.491607666015625,
+              "frame_start": 145,
+              "frame_end": 185
+            },
+            {
+              "price": 480000,
+              "phrase": "လေးသိန်းရှစ်သောင်း",
+              "score": -4.4923093054029675,
+              "frame_start": 159,
+              "frame_end": 185
+            },
+            {
+              "price": 410000,
+              "phrase": "လေးသိန်းတစ်သောင်း",
+              "score": -4.499523779925178,
+              "frame_start": 159,
+              "frame_end": 185
+            },
+            {
+              "price": 220000,
+              "phrase": "နှစ်သိန်းနှစ်သောင်း",
+              "score": -4.521927507300126,
+              "frame_start": 145,
+              "frame_end": 185
+            },
+            {
+              "price": 8000,
+              "phrase": "ရှစ်ထောင်",
+              "score": -4.5257858700222435,
+              "frame_start": 166,
+              "frame_end": 184
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 13.09082280000439,
+      "timing": {
+        "acoustic": 4.099845899996581,
+        "general": 1.310870999994222,
+        "rescore": 1.3525287999946158,
+        "recovery_calls": 1,
+        "spot": 6.327565899991896
+      }
+    },
+    {
+      "start": 20.0,
+      "end": 26.0,
+      "text": "brown brown is de black.",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 20.0,
+          "end": 26.0,
+          "ranked": [
+            {
+              "price": 200,
+              "phrase": "နှစ်ရာ",
+              "score": -6.239160140355428,
+              "frame_start": 232,
+              "frame_end": 260
+            },
+            {
+              "price": 100,
+              "phrase": "တစ်ရာ",
+              "score": -6.888751792907715,
+              "frame_start": 232,
+              "frame_end": 260
+            },
+            {
+              "price": 200000,
+              "phrase": "နှစ်သိန်း",
+              "score": -6.925796031951904,
+              "frame_start": 232,
+              "frame_end": 264
+            },
+            {
+              "price": 4200,
+              "phrase": "လေးထောင်နှစ်ရာ",
+              "score": -7.028183341026306,
+              "frame_start": 179,
+              "frame_end": 260
+            },
+            {
+              "price": 6200,
+              "phrase": "ခြောက်ထောင်နှစ်ရာ",
+              "score": -7.036274306914386,
+              "frame_start": 176,
+              "frame_end": 260
+            },
+            {
+              "price": 45000,
+              "phrase": "လေးသောင်းခွဲ",
+              "score": -7.063684682051341,
+              "frame_start": 179,
+              "frame_end": 238
+            },
+            {
+              "price": 65000,
+              "phrase": "ခြောက်သောင်းခွဲ",
+              "score": -7.065754175186157,
+              "frame_start": 176,
+              "frame_end": 238
+            },
+            {
+              "price": 6700,
+              "phrase": "ခြောက်ထောင်ခုနစ်ရာ",
+              "score": -7.166016830338372,
+              "frame_start": 176,
+              "frame_end": 260
+            },
+            {
+              "price": 62000,
+              "phrase": "ခြောက်သောင်းနှစ်ထောင်",
+              "score": -7.182705481847127,
+              "frame_start": 176,
+              "frame_end": 261
+            },
+            {
+              "price": 4700,
+              "phrase": "လေးထောင်ခုနစ်ရာ",
+              "score": -7.184413766860962,
+              "frame_start": 179,
+              "frame_end": 260
+            },
+            {
+              "price": 20000,
+              "phrase": "နှစ်သောင်း",
+              "score": -7.1882881164550785,
+              "frame_start": 232,
+              "frame_end": 264
+            },
+            {
+              "price": 42000,
+              "phrase": "လေးသောင်းနှစ်ထောင်",
+              "score": -7.200817704200745,
+              "frame_start": 179,
+              "frame_end": 261
+            },
+            {
+              "price": 5200,
+              "phrase": "ငါးထောင်နှစ်ရာ",
+              "score": -7.255287272589547,
+              "frame_start": 187,
+              "frame_end": 260
+            },
+            {
+              "price": 6500,
+              "phrase": "ခြောက်ထောင်ခွဲ",
+              "score": -7.267445172582354,
+              "frame_start": 176,
+              "frame_end": 238
+            },
+            {
+              "price": 6100,
+              "phrase": "ခြောက်ထောင်တစ်ရာ",
+              "score": -7.28909133374691,
+              "frame_start": 176,
+              "frame_end": 260
+            },
+            {
+              "price": 6800,
+              "phrase": "ခြောက်ထောင်ရှစ်ရာ",
+              "score": -7.299711073146147,
+              "frame_start": 176,
+              "frame_end": 260
+            },
+            {
+              "price": 4500,
+              "phrase": "လေးထောင်ခွဲ",
+              "score": -7.320194179361517,
+              "frame_start": 179,
+              "frame_end": 238
+            },
+            {
+              "price": 55000,
+              "phrase": "ငါးသောင်းခွဲ",
+              "score": -7.328639268875122,
+              "frame_start": 187,
+              "frame_end": 238
+            },
+            {
+              "price": 4100,
+              "phrase": "လေးထောင်တစ်ရာ",
+              "score": -7.338720376674946,
+              "frame_start": 179,
+              "frame_end": 260
+            },
+            {
+              "price": 4800,
+              "phrase": "လေးထောင်ရှစ်ရာ",
+              "score": -7.348070842879159,
+              "frame_start": 179,
+              "frame_end": 260
+            },
+            {
+              "price": 67000,
+              "phrase": "ခြောက်သောင်းခုနစ်ထောင်",
+              "score": -7.348633126779036,
+              "frame_start": 176,
+              "frame_end": 261
+            },
+            {
+              "price": 6400,
+              "phrase": "ခြောက်ထောင်လေးရာ",
+              "score": -7.358675077557564,
+              "frame_start": 176,
+              "frame_end": 260
+            },
+            {
+              "price": 52000,
+              "phrase": "ငါးသောင်းနှစ်ထောင်",
+              "score": -7.377454095416599,
+              "frame_start": 187,
+              "frame_end": 261
+            },
+            {
+              "price": 47000,
+              "phrase": "လေးသောင်းခုနစ်ထောင်",
+              "score": -7.391991176103291,
+              "frame_start": 179,
+              "frame_end": 261
+            },
+            {
+              "price": 61000,
+              "phrase": "ခြောက်သောင်းတစ်ထောင်",
+              "score": -7.392280662059784,
+              "frame_start": 176,
+              "frame_end": 261
+            },
+            {
+              "price": 68000,
+              "phrase": "ခြောက်သောင်းရှစ်ထောင်",
+              "score": -7.395963816415696,
+              "frame_start": 176,
+              "frame_end": 261
+            },
+            {
+              "price": 5700,
+              "phrase": "ငါးထောင်ခုနစ်ရာ",
+              "score": -7.396377436319987,
+              "frame_start": 187,
+              "frame_end": 260
+            },
+            {
+              "price": 60500,
+              "phrase": "ခြောက်သောင်းငါးရာ",
+              "score": -7.415057028041167,
+              "frame_start": 176,
+              "frame_end": 260
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -7.417620301246643,
+              "frame_start": 232,
+              "frame_end": 264
+            },
+            {
+              "price": 800000,
+              "phrase": "ရှစ်သိန်း",
+              "score": -7.4233988126118975,
+              "frame_start": 233,
+              "frame_end": 264
+            },
+            {
+              "price": 4400,
+              "phrase": "လေးထောင်လေးရာ",
+              "score": -7.424361907518827,
+              "frame_start": 179,
+              "frame_end": 260
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 12.190444499996374,
+      "timing": {
+        "acoustic": 4.943575299999793,
+        "general": 1.3484969999990426,
+        "rescore": 1.00188419999904,
+        "recovery_calls": 1,
+        "spot": 4.896471699990798
+      }
+    },
+    {
+      "start": 24.0,
+      "end": 26.47075,
+      "text": "brown နဲ့ ဒီ black နဲ့ပေါ့နော်။",
+      "prices": [],
+      "scan": true,
+      "recovery": [
+        {
+          "start": 24.0,
+          "end": 26.47075,
+          "ranked": [
+            {
+              "price": 600,
+              "phrase": "ခြောက်ရာ",
+              "score": -4.508521616458893,
+              "frame_start": 15,
+              "frame_end": 37
+            },
+            {
+              "price": 6000,
+              "phrase": "ခြောက်ထောင်",
+              "score": -4.669318762692538,
+              "frame_start": 15,
+              "frame_end": 61
+            },
+            {
+              "price": 200000,
+              "phrase": "နှစ်သိန်း",
+              "score": -4.696125586827596,
+              "frame_start": 31,
+              "frame_end": 63
+            },
+            {
+              "price": 100,
+              "phrase": "တစ်ရာ",
+              "score": -4.740400981903076,
+              "frame_start": 54,
+              "frame_end": 75
+            },
+            {
+              "price": 1200,
+              "phrase": "တစ်ထောင်နှစ်ရာ",
+              "score": -4.772829617772784,
+              "frame_start": 9,
+              "frame_end": 59
+            },
+            {
+              "price": 4200,
+              "phrase": "လေးထောင်နှစ်ရာ",
+              "score": -4.803850497518267,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 9200,
+              "phrase": "ကိုးထောင်နှစ်ရာ",
+              "score": -4.806513388951619,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 12000,
+              "phrase": "တစ်သောင်းနှစ်ထောင်",
+              "score": -4.873961289723714,
+              "frame_start": 9,
+              "frame_end": 61
+            },
+            {
+              "price": 92000,
+              "phrase": "ကိုးသောင်းနှစ်ထောင်",
+              "score": -4.8952310210780094,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 42000,
+              "phrase": "လေးသောင်းနှစ်ထောင်",
+              "score": -4.8980886406368676,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 60000,
+              "phrase": "ခြောက်သောင်း",
+              "score": -4.903350432713826,
+              "frame_start": 15,
+              "frame_end": 63
+            },
+            {
+              "price": 1100,
+              "phrase": "တစ်ထောင်တစ်ရာ",
+              "score": -4.930834751862746,
+              "frame_start": 9,
+              "frame_end": 59
+            },
+            {
+              "price": 100000,
+              "phrase": "တစ်သိန်း",
+              "score": -4.943295925855637,
+              "frame_start": 31,
+              "frame_end": 63
+            },
+            {
+              "price": 9100,
+              "phrase": "ကိုးထောင်တစ်ရာ",
+              "score": -4.955638425690787,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 4100,
+              "phrase": "လေးထောင်တစ်ရာ",
+              "score": -4.964241853127112,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 5200,
+              "phrase": "ငါးထောင်နှစ်ရာ",
+              "score": -4.971815773418972,
+              "frame_start": 9,
+              "frame_end": 59
+            },
+            {
+              "price": 11000,
+              "phrase": "တစ်သောင်းတစ်ထောင်",
+              "score": -5.00073766708374,
+              "frame_start": 9,
+              "frame_end": 61
+            },
+            {
+              "price": 91000,
+              "phrase": "ကိုးသောင်းတစ်ထောင်",
+              "score": -5.0161459181043835,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 41000,
+              "phrase": "လေးသောင်းတစ်ထောင်",
+              "score": -5.026284273932962,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 52000,
+              "phrase": "ငါးသောင်းနှစ်ထောင်",
+              "score": -5.02872829967075,
+              "frame_start": 9,
+              "frame_end": 61
+            },
+            {
+              "price": 2200,
+              "phrase": "နှစ်ထောင်နှစ်ရာ",
+              "score": -5.039808066685994,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 3200,
+              "phrase": "သုံးထောင်နှစ်ရာ",
+              "score": -5.056674178441366,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 1800,
+              "phrase": "တစ်ထောင်ရှစ်ရာ",
+              "score": -5.06365784576961,
+              "frame_start": 9,
+              "frame_end": 59
+            },
+            {
+              "price": 9800,
+              "phrase": "ကိုးထောင်ရှစ်ရာ",
+              "score": -5.077953068415324,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 22000,
+              "phrase": "နှစ်သောင်းနှစ်ထောင်",
+              "score": -5.079411029815674,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 32000,
+              "phrase": "သုံးသောင်းနှစ်ထောင်",
+              "score": -5.092726381201493,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 4800,
+              "phrase": "လေးထောင်ရှစ်ရာ",
+              "score": -5.094678725515093,
+              "frame_start": 0,
+              "frame_end": 59
+            },
+            {
+              "price": 18000,
+              "phrase": "တစ်သောင်းရှစ်ထောင်",
+              "score": -5.100161022610134,
+              "frame_start": 9,
+              "frame_end": 61
+            },
+            {
+              "price": 98000,
+              "phrase": "ကိုးသောင်းရှစ်ထောင်",
+              "score": -5.109525504865144,
+              "frame_start": 0,
+              "frame_end": 61
+            },
+            {
+              "price": 15000,
+              "phrase": "တစ်သောင်းခွဲ",
+              "score": -5.115965445836385,
+              "frame_start": 9,
+              "frame_end": 37
+            }
+          ],
+          "evidence": [],
+          "experimental_price": null
+        }
+      ],
+      "seconds": 1.854927599997609,
+      "timing": {
+        "acoustic": 0.679831200002809,
+        "general": 0.3302710999996634,
+        "rescore": 0.392873699995107,
+        "recovery_calls": 0,
+        "spot": 0.45194009999977425
+      }
+    }
+  ],
+  "calibrated": false,
+  "evaluation": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "missing": [
+      3500,
+      35000
+    ]
+  }
+}

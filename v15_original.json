@@ -1,0 +1,196 @@
+{
+  "duration": 26.47075,
+  "load_seconds": 3.611867200001143,
+  "jit_seconds": 2.465435099991737,
+  "processing_seconds": 20.127324000000954,
+  "rtf": 0.7603609266832619,
+  "acoustic_calls": 8,
+  "events": [],
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "anchors": [
+        {
+          "price": 1,
+          "phrase": "ဈေးနှုန်း",
+          "score": 0.0,
+          "frame_start": 31,
+          "frame_end": 47
+        },
+        {
+          "price": 1,
+          "phrase": "စျေးနှုန်း",
+          "score": -0.23862481117248535,
+          "frame_start": 31,
+          "frame_end": 47
+        }
+      ],
+      "candidates": [
+        {
+          "price": 3500,
+          "phrase": "သုံးထောင်ငါးရာ",
+          "score": -3.453349845749991,
+          "frame_start": 74,
+          "frame_end": 96,
+          "anchor": "ဈေးနှုန်း",
+          "direction": "after",
+          "margin": 0.1691442690198386,
+          "eligible": false,
+          "alternatives": [
+            {
+              "price": 3500,
+              "phrase": "သုံးထောင်ငါးရာ",
+              "score": -3.453349845749991,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 3000,
+              "phrase": "သုံးထောင်",
+              "score": -3.6224941147698297,
+              "frame_start": 74,
+              "frame_end": 97
+            },
+            {
+              "price": 30500,
+              "phrase": "သုံးသောင်းငါးရာ",
+              "score": -3.8798937956492106,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 9500,
+              "phrase": "ကိုးထောင်ငါးရာ",
+              "score": -4.093285509518215,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 3400,
+              "phrase": "သုံးထောင်လေးရာ",
+              "score": -4.316514270646231,
+              "frame_start": 74,
+              "frame_end": 96
+            }
+          ],
+          "start": 1.4849498327759196,
+          "end": 1.9264214046822743,
+          "status": "experimental"
+        },
+        {
+          "price": 3500,
+          "phrase": "သုံးထောင်ငါးရာ",
+          "score": -3.453349845749991,
+          "frame_start": 74,
+          "frame_end": 96,
+          "anchor": "စျေးနှုန်း",
+          "direction": "after",
+          "margin": 0.1691442690198386,
+          "eligible": false,
+          "alternatives": [
+            {
+              "price": 3500,
+              "phrase": "သုံးထောင်ငါးရာ",
+              "score": -3.453349845749991,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 3000,
+              "phrase": "သုံးထောင်",
+              "score": -3.6224941147698297,
+              "frame_start": 74,
+              "frame_end": 97
+            },
+            {
+              "price": 30500,
+              "phrase": "သုံးသောင်းငါးရာ",
+              "score": -3.8798937956492106,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 9500,
+              "phrase": "ကိုးထောင်ငါးရာ",
+              "score": -4.093285509518215,
+              "frame_start": 74,
+              "frame_end": 96
+            },
+            {
+              "price": 3400,
+              "phrase": "သုံးထောင်လေးရာ",
+              "score": -4.316514270646231,
+              "frame_start": 74,
+              "frame_end": 96
+            }
+          ],
+          "start": 1.4849498327759196,
+          "end": 1.9264214046822743,
+          "status": "experimental"
+        }
+      ],
+      "seconds": 2.845085900000413
+    },
+    {
+      "start": 3.0,
+      "end": 9.0,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 2.604010000010021
+    },
+    {
+      "start": 6.0,
+      "end": 12.0,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 2.773971900009201
+    },
+    {
+      "start": 9.0,
+      "end": 15.0,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 2.325880300006247
+    },
+    {
+      "start": 12.0,
+      "end": 18.0,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 3.097651500007487
+    },
+    {
+      "start": 15.0,
+      "end": 21.0,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 2.281443899992155
+    },
+    {
+      "start": 18.0,
+      "end": 24.0,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 2.068391300010262
+    },
+    {
+      "start": 21.0,
+      "end": 26.47075,
+      "anchors": [],
+      "candidates": [],
+      "seconds": 2.104495199993835
+    }
+  ],
+  "calibrated": false,
+  "evaluation": {
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "missing": [
+      3500,
+      35000
+    ],
+    "unexpected": []
+  }
+}

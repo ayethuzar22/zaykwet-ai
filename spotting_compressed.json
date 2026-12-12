@@ -1,0 +1,1021 @@
+{
+  "audio": "D:\\LiveSale\\advanced_audio\\compressed.wav",
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "candidates": [
+        {
+          "price": 500,
+          "phrase": "ငါးရာ",
+          "score": -0.8403064250946045,
+          "frame_start": 89,
+          "frame_end": 97
+        },
+        {
+          "price": 3500,
+          "phrase": "သုံးထောင်ငါးရာ",
+          "score": -1.0474316562925066,
+          "frame_start": 74,
+          "frame_end": 97
+        },
+        {
+          "price": 3000,
+          "phrase": "သုံးထောင်",
+          "score": -1.1625012291802301,
+          "frame_start": 74,
+          "frame_end": 88
+        },
+        {
+          "price": 30500,
+          "phrase": "သုံးသောင်းငါးရာ",
+          "score": -1.3945847352345784,
+          "frame_start": 74,
+          "frame_end": 97
+        },
+        {
+          "price": 30000,
+          "phrase": "သုံးသောင်း",
+          "score": -1.6717238903045655,
+          "frame_start": 74,
+          "frame_end": 89
+        },
+        {
+          "price": 9500,
+          "phrase": "ကိုးထောင်ငါးရာ",
+          "score": -1.7343753916876656,
+          "frame_start": 74,
+          "frame_end": 97
+        },
+        {
+          "price": 4500,
+          "phrase": "လေးထောင်ငါးရာ",
+          "score": -1.7671806812286377,
+          "frame_start": 74,
+          "frame_end": 97
+        },
+        {
+          "price": 1500,
+          "phrase": "တစ်ထောင်ငါးရာ",
+          "score": -1.840688760464008,
+          "frame_start": 74,
+          "frame_end": 97
+        },
+        {
+          "price": 5500,
+          "phrase": "ငါးထောင်ငါးရာ",
+          "score": -1.9026476236490102,
+          "frame_start": 77,
+          "frame_end": 97
+        },
+        {
+          "price": 3400,
+          "phrase": "သုံးထောင်လေးရာ",
+          "score": -2.0083215066364835,
+          "frame_start": 74,
+          "frame_end": 97
+        }
+      ],
+      "margin": 0.20712523119790205,
+      "experimental_price": null
+    },
+    {
+      "start": 2.0,
+      "end": 6.0,
+      "candidates": [
+        {
+          "price": 90000,
+          "phrase": "ကိုးသောင်း",
+          "score": -1.3123274326324463,
+          "frame_start": 20,
+          "frame_end": 34
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -1.4178156852722168,
+          "frame_start": 20,
+          "frame_end": 30
+        },
+        {
+          "price": 900000,
+          "phrase": "ကိုးသိန်း",
+          "score": -1.4855086538526747,
+          "frame_start": 20,
+          "frame_end": 34
+        },
+        {
+          "price": 9000,
+          "phrase": "ကိုးထောင်",
+          "score": -1.5503398047553167,
+          "frame_start": 20,
+          "frame_end": 33
+        },
+        {
+          "price": 600000,
+          "phrase": "ခြောက်သိန်း",
+          "score": -1.839452786879106,
+          "frame_start": 1,
+          "frame_end": 27
+        },
+        {
+          "price": 60000,
+          "phrase": "ခြောက်သောင်း",
+          "score": -1.8755294879277546,
+          "frame_start": 1,
+          "frame_end": 34
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -1.9004000127315521,
+          "frame_start": 12,
+          "frame_end": 27
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -2.0861327052116394,
+          "frame_start": 12,
+          "frame_end": 27
+        },
+        {
+          "price": 6000,
+          "phrase": "ခြောက်ထောင်",
+          "score": -2.1214670701460405,
+          "frame_start": 1,
+          "frame_end": 33
+        },
+        {
+          "price": 9900,
+          "phrase": "ကိုးထောင်ကိုးရာ",
+          "score": -2.1327304522196453,
+          "frame_start": 0,
+          "frame_end": 30
+        }
+      ],
+      "margin": 0.10548825263977046,
+      "experimental_price": null
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "candidates": [
+        {
+          "price": 9000,
+          "phrase": "ကိုးထောင်",
+          "score": -1.4278462727864583,
+          "frame_start": 45,
+          "frame_end": 126
+        },
+        {
+          "price": 90000,
+          "phrase": "ကိုးသောင်း",
+          "score": -1.5704086303710938,
+          "frame_start": 45,
+          "frame_end": 127
+        },
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -1.6407904624938965,
+          "frame_start": 13,
+          "frame_end": 27
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -1.6816719770431519,
+          "frame_start": 38,
+          "frame_end": 127
+        },
+        {
+          "price": 409000,
+          "phrase": "လေးသိန်းကိုးထောင်",
+          "score": -1.7335989475250244,
+          "frame_start": 13,
+          "frame_end": 126
+        },
+        {
+          "price": 49000,
+          "phrase": "လေးသောင်းကိုးထောင်",
+          "score": -1.7446533838907878,
+          "frame_start": 13,
+          "frame_end": 126
+        },
+        {
+          "price": 4000,
+          "phrase": "လေးထောင်",
+          "score": -1.7506553530693054,
+          "frame_start": 38,
+          "frame_end": 126
+        },
+        {
+          "price": 490000,
+          "phrase": "လေးသိန်းကိုးသောင်း",
+          "score": -1.7958139975865681,
+          "frame_start": 13,
+          "frame_end": 127
+        },
+        {
+          "price": 9100,
+          "phrase": "ကိုးထောင်တစ်ရာ",
+          "score": -1.8149603264672416,
+          "frame_start": 45,
+          "frame_end": 140
+        },
+        {
+          "price": 509000,
+          "phrase": "ငါးသိန်းကိုးထောင်",
+          "score": -1.8569802115945255,
+          "frame_start": 7,
+          "frame_end": 126
+        }
+      ],
+      "margin": 0.14256235758463554,
+      "experimental_price": null
+    },
+    {
+      "start": 6.0,
+      "end": 10.0,
+      "candidates": [
+        {
+          "price": 500000,
+          "phrase": "ငါးသိန်း",
+          "score": -2.052033632993698,
+          "frame_start": 20,
+          "frame_end": 41
+        },
+        {
+          "price": 90000,
+          "phrase": "ကိုးသောင်း",
+          "score": -2.1177957534790037,
+          "frame_start": 42,
+          "frame_end": 60
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -2.170060396194458,
+          "frame_start": 42,
+          "frame_end": 58
+        },
+        {
+          "price": 50000,
+          "phrase": "ငါးသောင်း",
+          "score": -2.199693520863851,
+          "frame_start": 20,
+          "frame_end": 41
+        },
+        {
+          "price": 590000,
+          "phrase": "ငါးသိန်းကိုးသောင်း",
+          "score": -2.1999929083718195,
+          "frame_start": 20,
+          "frame_end": 60
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -2.2557616233825684,
+          "frame_start": 20,
+          "frame_end": 41
+        },
+        {
+          "price": 600000,
+          "phrase": "ခြောက်သိန်း",
+          "score": -2.2800394838506524,
+          "frame_start": 20,
+          "frame_end": 41
+        },
+        {
+          "price": 490000,
+          "phrase": "လေးသိန်းကိုးသောင်း",
+          "score": -2.290538681877984,
+          "frame_start": 20,
+          "frame_end": 60
+        },
+        {
+          "price": 690000,
+          "phrase": "ခြောက်သိန်းကိုးသောင်း",
+          "score": -2.2982875051952543,
+          "frame_start": 20,
+          "frame_end": 60
+        },
+        {
+          "price": 990000,
+          "phrase": "ကိုးသိန်းကိုးသောင်း",
+          "score": -2.3231002782520496,
+          "frame_start": 20,
+          "frame_end": 60
+        }
+      ],
+      "margin": 0.06576212048530561,
+      "experimental_price": null
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "candidates": [
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -1.5977964878082276,
+          "frame_start": 120,
+          "frame_end": 146
+        },
+        {
+          "price": 100,
+          "phrase": "တစ်ရာ",
+          "score": -1.8568498611450195,
+          "frame_start": 120,
+          "frame_end": 146
+        },
+        {
+          "price": 40000,
+          "phrase": "လေးသောင်း",
+          "score": -1.8848815494113498,
+          "frame_start": 120,
+          "frame_end": 174
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -1.9314179023106892,
+          "frame_start": 120,
+          "frame_end": 146
+        },
+        {
+          "price": 4000,
+          "phrase": "လေးထောင်",
+          "score": -1.9527398645877838,
+          "frame_start": 120,
+          "frame_end": 180
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -1.9619744420051575,
+          "frame_start": 120,
+          "frame_end": 198
+        },
+        {
+          "price": 90000,
+          "phrase": "ကိုးသောင်း",
+          "score": -1.9734581470489503,
+          "frame_start": 120,
+          "frame_end": 174
+        },
+        {
+          "price": 10000,
+          "phrase": "တစ်သောင်း",
+          "score": -2.038427538341946,
+          "frame_start": 120,
+          "frame_end": 174
+        },
+        {
+          "price": 900000,
+          "phrase": "ကိုးသိန်း",
+          "score": -2.090115043852064,
+          "frame_start": 120,
+          "frame_end": 174
+        },
+        {
+          "price": 1000,
+          "phrase": "တစ်ထောင်",
+          "score": -2.114648222923279,
+          "frame_start": 120,
+          "frame_end": 180
+        }
+      ],
+      "margin": 0.2590533733367919,
+      "experimental_price": null
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "candidates": [
+        {
+          "price": 500,
+          "phrase": "ငါးရာ",
+          "score": -4.149873828887939,
+          "frame_start": 149,
+          "frame_end": 166
+        },
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -4.2541591167449955,
+          "frame_start": 20,
+          "frame_end": 153
+        },
+        {
+          "price": 40500,
+          "phrase": "လေးသောင်းငါးရာ",
+          "score": -4.3413524968283514,
+          "frame_start": 20,
+          "frame_end": 166
+        },
+        {
+          "price": 90500,
+          "phrase": "ကိုးသောင်းငါးရာ",
+          "score": -4.406895621617635,
+          "frame_start": 20,
+          "frame_end": 166
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -4.439549724260966,
+          "frame_start": 20,
+          "frame_end": 153
+        },
+        {
+          "price": 40000,
+          "phrase": "လေးသောင်း",
+          "score": -4.447729534573025,
+          "frame_start": 20,
+          "frame_end": 49
+        },
+        {
+          "price": 90000,
+          "phrase": "ကိုးသောင်း",
+          "score": -4.535406517982483,
+          "frame_start": 20,
+          "frame_end": 49
+        },
+        {
+          "price": 45000,
+          "phrase": "လေးသောင်းငါးထောင်",
+          "score": -4.550062347860897,
+          "frame_start": 20,
+          "frame_end": 168
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -4.555382311344147,
+          "frame_start": 20,
+          "frame_end": 80
+        },
+        {
+          "price": 50500,
+          "phrase": "ငါးသောင်းငါးရာ",
+          "score": -4.558225631713867,
+          "frame_start": 16,
+          "frame_end": 166
+        }
+      ],
+      "margin": 0.10428528785705637,
+      "experimental_price": null
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "candidates": [
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -2.142794042825699,
+          "frame_start": 163,
+          "frame_end": 182
+        },
+        {
+          "price": 900000,
+          "phrase": "ကိုးသိန်း",
+          "score": -2.224017964469062,
+          "frame_start": 163,
+          "frame_end": 182
+        },
+        {
+          "price": 800000,
+          "phrase": "ရှစ်သိန်း",
+          "score": -2.2621547910902233,
+          "frame_start": 163,
+          "frame_end": 182
+        },
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -2.324306678771973,
+          "frame_start": 163,
+          "frame_end": 171
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -2.4158904552459717,
+          "frame_start": 163,
+          "frame_end": 171
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -2.4167144298553467,
+          "frame_start": 163,
+          "frame_end": 182
+        },
+        {
+          "price": 600000,
+          "phrase": "ခြောက်သိန်း",
+          "score": -2.436489083550193,
+          "frame_start": 163,
+          "frame_end": 182
+        },
+        {
+          "price": 500000,
+          "phrase": "ငါးသိန်း",
+          "score": -2.59955233335495,
+          "frame_start": 165,
+          "frame_end": 182
+        },
+        {
+          "price": 200000,
+          "phrase": "နှစ်သိန်း",
+          "score": -2.6017089419894748,
+          "frame_start": 163,
+          "frame_end": 182
+        },
+        {
+          "price": 8000,
+          "phrase": "ရှစ်ထောင်",
+          "score": -2.698268625471327,
+          "frame_start": 163,
+          "frame_end": 189
+        }
+      ],
+      "margin": 0.081223921643363,
+      "experimental_price": null
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "candidates": [
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -1.9617701053619385,
+          "frame_start": 63,
+          "frame_end": 71
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -2.3360675573349,
+          "frame_start": 63,
+          "frame_end": 71
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -2.3737664222717285,
+          "frame_start": 63,
+          "frame_end": 82
+        },
+        {
+          "price": 900000,
+          "phrase": "ကိုးသိန်း",
+          "score": -2.530975765652127,
+          "frame_start": 63,
+          "frame_end": 82
+        },
+        {
+          "price": 500000,
+          "phrase": "ငါးသိန်း",
+          "score": -2.542456030845642,
+          "frame_start": 65,
+          "frame_end": 82
+        },
+        {
+          "price": 800000,
+          "phrase": "ရှစ်သိန်း",
+          "score": -2.6074563132392035,
+          "frame_start": 68,
+          "frame_end": 95
+        },
+        {
+          "price": 8000,
+          "phrase": "ရှစ်ထောင်",
+          "score": -2.6260609361860485,
+          "frame_start": 68,
+          "frame_end": 96
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -2.635461062192917,
+          "frame_start": 70,
+          "frame_end": 95
+        },
+        {
+          "price": 1000,
+          "phrase": "တစ်ထောင်",
+          "score": -2.6563912630081177,
+          "frame_start": 70,
+          "frame_end": 96
+        },
+        {
+          "price": 600000,
+          "phrase": "ခြောက်သိန်း",
+          "score": -2.7523738904432817,
+          "frame_start": 63,
+          "frame_end": 82
+        }
+      ],
+      "margin": 0.3742974519729614,
+      "experimental_price": null
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "candidates": [
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -1.4022422790527345,
+          "frame_start": 159,
+          "frame_end": 170
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -3.0932657718658447,
+          "frame_start": 172,
+          "frame_end": 185
+        },
+        {
+          "price": 800000,
+          "phrase": "ရှစ်သိန်း",
+          "score": -3.117606268988715,
+          "frame_start": 166,
+          "frame_end": 185
+        },
+        {
+          "price": 400000,
+          "phrase": "လေးသိန်း",
+          "score": -3.2972623109817505,
+          "frame_start": 159,
+          "frame_end": 185
+        },
+        {
+          "price": 200,
+          "phrase": "နှစ်ရာ",
+          "score": -3.335379679997762,
+          "frame_start": 145,
+          "frame_end": 154
+        },
+        {
+          "price": 100,
+          "phrase": "တစ်ရာ",
+          "score": -3.3510504722595216,
+          "frame_start": 179,
+          "frame_end": 187
+        },
+        {
+          "price": 200000,
+          "phrase": "နှစ်သိန်း",
+          "score": -3.4191317558288574,
+          "frame_start": 172,
+          "frame_end": 185
+        },
+        {
+          "price": 80000,
+          "phrase": "ရှစ်သောင်း",
+          "score": -3.5570996761322022,
+          "frame_start": 166,
+          "frame_end": 185
+        },
+        {
+          "price": 10000,
+          "phrase": "တစ်သောင်း",
+          "score": -3.5842962794833713,
+          "frame_start": 172,
+          "frame_end": 185
+        },
+        {
+          "price": 240000,
+          "phrase": "နှစ်သိန်းလေးသောင်း",
+          "score": -3.6109511852264404,
+          "frame_start": 145,
+          "frame_end": 185
+        }
+      ],
+      "margin": 1.6910234928131103,
+      "experimental_price": null
+    },
+    {
+      "start": 18.0,
+      "end": 22.0,
+      "candidates": [
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -1.321312141418457,
+          "frame_start": 59,
+          "frame_end": 70
+        },
+        {
+          "price": 900,
+          "phrase": "ကိုးရာ",
+          "score": -2.9523141384124756,
+          "frame_start": 21,
+          "frame_end": 34
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -3.0947014689445496,
+          "frame_start": 72,
+          "frame_end": 85
+        },
+        {
+          "price": 100,
+          "phrase": "တစ်ရာ",
+          "score": -3.1255226135253906,
+          "frame_start": 30,
+          "frame_end": 41
+        },
+        {
+          "price": 200000,
+          "phrase": "နှစ်သိန်း",
+          "score": -3.1276155047946506,
+          "frame_start": 45,
+          "frame_end": 59
+        },
+        {
+          "price": 800000,
+          "phrase": "ရှစ်သိန်း",
+          "score": -3.2024265395270453,
+          "frame_start": 66,
+          "frame_end": 85
+        },
+        {
+          "price": 40000,
+          "phrase": "လေးသောင်း",
+          "score": -3.3795909881591797,
+          "frame_start": 30,
+          "frame_end": 44
+        },
+        {
+          "price": 200,
+          "phrase": "နှစ်ရာ",
+          "score": -3.406655708948771,
+          "frame_start": 45,
+          "frame_end": 54
+        },
+        {
+          "price": 2400,
+          "phrase": "နှစ်ထောင်လေးရာ",
+          "score": -3.4317233562469482,
+          "frame_start": 45,
+          "frame_end": 70
+        },
+        {
+          "price": 10000,
+          "phrase": "တစ်သောင်း",
+          "score": -3.463317977057563,
+          "frame_start": 30,
+          "frame_end": 44
+        }
+      ],
+      "margin": 1.6310019969940186,
+      "experimental_price": null
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "candidates": [
+        {
+          "price": 600,
+          "phrase": "ခြောက်ရာ",
+          "score": -3.340575158596039,
+          "frame_start": 176,
+          "frame_end": 197
+        },
+        {
+          "price": 40000,
+          "phrase": "လေးသောင်း",
+          "score": -3.4402154286702475,
+          "frame_start": 4,
+          "frame_end": 193
+        },
+        {
+          "price": 10000,
+          "phrase": "တစ်သောင်း",
+          "score": -3.44171502855089,
+          "frame_start": 4,
+          "frame_end": 193
+        },
+        {
+          "price": 50000,
+          "phrase": "ငါးသောင်း",
+          "score": -3.581987116071913,
+          "frame_start": 6,
+          "frame_end": 193
+        },
+        {
+          "price": 4000,
+          "phrase": "လေးထောင်",
+          "score": -3.746696352958679,
+          "frame_start": 4,
+          "frame_end": 191
+        },
+        {
+          "price": 1000,
+          "phrase": "တစ်ထောင်",
+          "score": -3.748383402824402,
+          "frame_start": 4,
+          "frame_end": 191
+        },
+        {
+          "price": 90000,
+          "phrase": "ကိုးသောင်း",
+          "score": -3.820473289489746,
+          "frame_start": 4,
+          "frame_end": 193
+        },
+        {
+          "price": 5000,
+          "phrase": "ငါးထောင်",
+          "score": -3.906189501285553,
+          "frame_start": 6,
+          "frame_end": 191
+        },
+        {
+          "price": 600000,
+          "phrase": "ခြောက်သိန်း",
+          "score": -3.9808874130249023,
+          "frame_start": 176,
+          "frame_end": 199
+        },
+        {
+          "price": 20000,
+          "phrase": "နှစ်သောင်း",
+          "score": -4.049046325683594,
+          "frame_start": 4,
+          "frame_end": 193
+        }
+      ],
+      "margin": 0.09964027007420873,
+      "experimental_price": null
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "candidates": [
+        {
+          "price": 200,
+          "phrase": "နှစ်ရာ",
+          "score": -5.777093728383382,
+          "frame_start": 133,
+          "frame_end": 160
+        },
+        {
+          "price": 100,
+          "phrase": "တစ်ရာ",
+          "score": -6.054172515869141,
+          "frame_start": 133,
+          "frame_end": 160
+        },
+        {
+          "price": 800,
+          "phrase": "ရှစ်ရာ",
+          "score": -6.171978155771892,
+          "frame_start": 133,
+          "frame_end": 160
+        },
+        {
+          "price": 200000,
+          "phrase": "နှစ်သိန်း",
+          "score": -6.244395097096761,
+          "frame_start": 133,
+          "frame_end": 176
+        },
+        {
+          "price": 400,
+          "phrase": "လေးရာ",
+          "score": -6.253851127624512,
+          "frame_start": 133,
+          "frame_end": 160
+        },
+        {
+          "price": 20000,
+          "phrase": "နှစ်သောင်း",
+          "score": -6.434433841705323,
+          "frame_start": 133,
+          "frame_end": 176
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -6.4759820103645325,
+          "frame_start": 133,
+          "frame_end": 176
+        },
+        {
+          "price": 800000,
+          "phrase": "ရှစ်သိန်း",
+          "score": -6.507651382022434,
+          "frame_start": 133,
+          "frame_end": 176
+        },
+        {
+          "price": 60000,
+          "phrase": "ခြောက်သောင်း",
+          "score": -6.513442834218343,
+          "frame_start": 76,
+          "frame_end": 129
+        },
+        {
+          "price": 6200,
+          "phrase": "ခြောက်ထောင်နှစ်ရာ",
+          "score": -6.5412032043232635,
+          "frame_start": 76,
+          "frame_end": 160
+        }
+      ],
+      "margin": 0.27707878748575876,
+      "experimental_price": null
+    },
+    {
+      "start": 24.0,
+      "end": 26.47075,
+      "candidates": [
+        {
+          "price": 200,
+          "phrase": "နှစ်ရာ",
+          "score": -4.020950754483541,
+          "frame_start": 31,
+          "frame_end": 59
+        },
+        {
+          "price": 600,
+          "phrase": "ခြောက်ရာ",
+          "score": -4.188251972198486,
+          "frame_start": 15,
+          "frame_end": 38
+        },
+        {
+          "price": 100,
+          "phrase": "တစ်ရာ",
+          "score": -4.259126138687134,
+          "frame_start": 31,
+          "frame_end": 59
+        },
+        {
+          "price": 200000,
+          "phrase": "နှစ်သိန်း",
+          "score": -4.275368187162611,
+          "frame_start": 31,
+          "frame_end": 63
+        },
+        {
+          "price": 20000,
+          "phrase": "နှစ်သောင်း",
+          "score": -4.410761785507202,
+          "frame_start": 31,
+          "frame_end": 63
+        },
+        {
+          "price": 6000,
+          "phrase": "ခြောက်ထောင်",
+          "score": -4.449282559481534,
+          "frame_start": 15,
+          "frame_end": 61
+        },
+        {
+          "price": 100000,
+          "phrase": "တစ်သိန်း",
+          "score": -4.456029981374741,
+          "frame_start": 31,
+          "frame_end": 63
+        },
+        {
+          "price": 2000,
+          "phrase": "နှစ်ထောင်",
+          "score": -4.462795125113593,
+          "frame_start": 31,
+          "frame_end": 62
+        },
+        {
+          "price": 1200,
+          "phrase": "တစ်ထောင်နှစ်ရာ",
+          "score": -4.490209664617266,
+          "frame_start": 9,
+          "frame_end": 59
+        },
+        {
+          "price": 4200,
+          "phrase": "လေးထောင်နှစ်ရာ",
+          "score": -4.5094507592065,
+          "frame_start": 1,
+          "frame_end": 59
+        }
+      ],
+      "margin": 0.16730121771494577,
+      "experimental_price": null
+    }
+  ],
+  "seconds": 102.3672954000067,
+  "calibrated": false
+}

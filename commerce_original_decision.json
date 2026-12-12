@@ -1,0 +1,40 @@
+{
+  "experimental_prices": [
+    3500
+  ],
+  "decisions": [
+    {
+      "start": 0.0,
+      "end": 9.4,
+      "price": null,
+      "reason": "INSUFFICIENT_CANDIDATES"
+    },
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "price": 3500,
+      "best_candidate": 3500,
+      "candidate_margin": 7.4132,
+      "correction_penalty": 4.4177,
+      "edit_cost": 0.2857142857142857,
+      "status": "EXPERIMENTAL_ACCEPTED"
+    },
+    {
+      "start": 9.4,
+      "end": 18.08,
+      "price": null,
+      "reason": "NO_PRICE_CONTEXT"
+    },
+    {
+      "start": 18.08,
+      "end": 26.47075,
+      "price": null,
+      "reason": "NO_PRICE_CONTEXT"
+    }
+  ],
+  "thresholds": {
+    "margin": 5.0,
+    "penalty": 5.0,
+    "edit": 0.35
+  }
+}

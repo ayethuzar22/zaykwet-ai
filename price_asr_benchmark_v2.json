@@ -1,0 +1,321 @@
+[
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 5,
+    "profile": "baseline",
+    "raw_text": "လော့ သူရဲ့ ဆေးနှုန်းကရတော့ သုံးတော့ ငါရဲ့ပြီး ဗျော် ကွန်းပါး ရူးဇို့ တစ်လုံး နဲ့ မှန�",
+    "corrected_text": "လော့ သူရဲ့ ဈေးနှုန်းကရတော့ သုံးတော့ ငါရဲ့ပြီး ဗျော် ကွန်းပါး ရူးဇို့ တစ်လုံး နဲ့ မှန�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 18.43
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 5,
+    "profile": "short_prompt",
+    "raw_text": "လေ သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတုံး ငါရဲပေတ် ဗျော် ကွန်းပါမှာ ရူးဇို့ တစ်လုံး နဲ့ မှန်�",
+    "corrected_text": "လေ သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတုံး ငါရဲပေတ် ဗျော် ကွန်းပါမှာ ရူးဇို့ တစ်လုံး နဲ့ မှန်�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 22.57
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 5,
+    "profile": "beam5_prompt",
+    "raw_text": "လေ သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတုံး ငါရဲပေတ် ဗျော် ကွန်းပါမှတ် ရူဟိုဆို တစ်လုံး နဲ့ မှ�",
+    "corrected_text": "လေ သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတုံး ငါရဲပေတ် ဗျော် ကွန်းပါမှတ် ရူဟိုဆို တစ်လုံး နဲ့ မှ�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 23.91
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 8,
+    "profile": "baseline",
+    "raw_text": "လော သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတော့ ငါရဲပေးပုရော ကွန်းပါး မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်�",
+    "corrected_text": "လော သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတော့ ငါရဲပေးပုရော ကွန်းပါး မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 12.49
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 8,
+    "profile": "short_prompt",
+    "raw_text": "လော့ သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတောင်း က ပစ်ဘူးရောလ် ဂုဏ်မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်း�",
+    "corrected_text": "လော့ သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတောင်း က ပစ်ဘူးရောလ် ဂုဏ်မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်း�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 15.86
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 8,
+    "profile": "beam5_prompt",
+    "raw_text": "လော့ သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတုန်း ငါရဲပေးဘူး ရိုဂွန်မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrected_text": "လော့ သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတုန်း ငါရဲပေးဘူး ရိုဂွန်မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 22.15
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 12,
+    "profile": "baseline",
+    "raw_text": "လော့ သူရဲ့ ဆေးနှုန်းကကြတော့ သုံးတော့ ငါရဲပေးဘူး ရိုဂွန် မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrected_text": "လော့ သူရဲ့ ဈေးနှုန်းကကြတော့ သုံးတော့ ငါရဲပေးဘူး ရိုဂွန် မှာ ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 13.24
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 12,
+    "profile": "short_prompt",
+    "raw_text": "လော့ သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတောင်းရဲပြီး ဗျော် ကွန်းပန်းမှာ ယူဇို့ တစ်လုံး နဲ့ မ�",
+    "corrected_text": "လော့ သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတောင်းရဲပြီး ဗျော် ကွန်းပန်းမှာ ယူဇို့ တစ်လုံး နဲ့ မ�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 15.43
+  },
+  {
+    "audio": "test_audio.wav",
+    "start": 0,
+    "end": 12,
+    "profile": "beam5_prompt",
+    "raw_text": "လော့ သူရဲ့ ဆေးနှုန်းကြတော့ သုံးတုံး ငါရဲပေတီဗျော် ကွန်းပါမှာ ယူဇို တစ်လုံး နဲ့ မှန်�",
+    "corrected_text": "လော့ သူရဲ့ ဈေးနှုန်းကြတော့ သုံးတုံး ငါရဲပေတီဗျော် ကွန်းပါမှာ ယူဇို တစ်လုံး နဲ့ မှန်�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 22.43
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 5,
+    "profile": "baseline",
+    "raw_text": "လော့ အသွပ်စေ နှုန်းကရတော့ သုံးတော့ ငါရပေးဘူး ကွန်းမှန် ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ်ပေ�",
+    "corrected_text": "လော့ အသွပ်စေ နှုန်းကရတော့ သုံးတော့ ငါရပေးဘူး ကွန်းမှန် ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ်ပေ�",
+    "corrections": [],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 12.38
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 5,
+    "profile": "short_prompt",
+    "raw_text": "လော့ ဆေးနှုန်းခါကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrected_text": "လော့ ဈေးနှုန်းခါကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 15.22
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 5,
+    "profile": "beam5_prompt",
+    "raw_text": "လား သဲ ဆေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်မှန် ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ်ပေ�",
+    "corrected_text": "လား သဲ ဈေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်မှန် ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ်ပေ�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 21.27
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 8,
+    "profile": "baseline",
+    "raw_text": "လောသရဲဆေးနှုန်းကရတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်မှာ ယူဟုဆို တစ်လုံး နဲ့ မှန်ငယ်ပ�",
+    "corrected_text": "လောသရဲဈေးနှုန်းကရတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်မှာ ယူဟုဆို တစ်လုံး နဲ့ မှန်ငယ်ပ�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 12.38
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 8,
+    "profile": "short_prompt",
+    "raw_text": "လော့ ဆေးနှုန်းကြတော့ သုံးတောင်း က ပစ္ပရောကွန်း ယူဟို ဆို တစ်လုံး နဲ့ မှန်ငယ့်ပေးပါ န�",
+    "corrected_text": "လော့ ဈေးနှုန်းကြတော့ သုံးတောင်း က ပစ္ပရောကွန်း ယူဟို ဆို တစ်လုံး နဲ့ မှန်ငယ့်ပေးပါ န�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 15.06
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 8,
+    "profile": "beam5_prompt",
+    "raw_text": "လော့ ဆေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ့�",
+    "corrected_text": "လော့ ဈေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ့�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 20.41
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 12,
+    "profile": "baseline",
+    "raw_text": "တော့ ဆေးနှုန်းကရတော့ သုံးတော့ ငါရပေတ်ပြီး ကွန်းပါးမှာ ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ်ပေ�",
+    "corrected_text": "တော့ ဈေးနှုန်းကရတော့ သုံးတော့ ငါရပေတ်ပြီး ကွန်းပါးမှာ ယူဇို့ တစ်လုံး နဲ့ မှန်ငယ်ပေ�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 12.41
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 12,
+    "profile": "short_prompt",
+    "raw_text": "လော့ သဲ ဆေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrected_text": "လော့ သဲ ဈေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 15.85
+  },
+  {
+    "audio": "test_audio_clean.wav",
+    "start": 0,
+    "end": 12,
+    "profile": "beam5_prompt",
+    "raw_text": "လော့ သဲ ဆေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrected_text": "လော့ သဲ ဈေးနှုန်းကြတော့ သုံးတော့ ငါရဲဖြစ်ဘရိုး ကွန်းပါမှတ် ယူဇို့ တစ်လုံး နဲ့ မှန်င�",
+    "corrections": [
+      {
+        "original": "ဆေးနှုန်း",
+        "replacement": "ဈေးနှုန်း"
+      }
+    ],
+    "token_count": 224,
+    "unicode_error": true,
+    "prices": [],
+    "seconds": 21.81
+  }
+]

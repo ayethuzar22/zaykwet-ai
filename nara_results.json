@@ -1,0 +1,42 @@
+{
+  "model": "Nara SAR INT8",
+  "audio": "D:\\LiveSale\\test_audio.wav",
+  "raw_transcript": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ ၃၅ ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့ နောက်ပစ္စည်ခုပြရမယ်နော်။ ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေး ရမယ်သည် Brown brown နဲ့ ဒီ blog နဲ့ပေါ့နော်။",
+  "corrected_transcript": "နော် သူ့ရဲ့ဈေးနှုန်းကကျတော့ ၃၅ ဖြစ်ပြီးတော့ ကွန်မမှာ ယူလို့ တစ်လုံးတည်းပဲ မှန်ခဲ့ပေးပါနော် သယ်လေးတို့ နောက်ပစ္စည်ခုပြရမယ်နော်။ ဒါကတော့ စိတ်ထုတ် ပိုက်ဆံအိတ်လေးဖြစ်ပါတယ်။ သူ့ရဲ့ ကာလက နှစ်မျိုးလေး ရမယ်သည် Brown brown နဲ့ ဒီ blog နဲ့ပေါ့နော်။",
+  "detected_prices": [],
+  "accepted_prices": [],
+  "candidates": [],
+  "processing_seconds": 18.964,
+  "candidate_evaluation": {
+    "expected": [
+      3500,
+      35000
+    ],
+    "predicted": [],
+    "missing": [
+      3500,
+      35000
+    ],
+    "unexpected": [],
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_match": false
+  },
+  "automatic_evaluation": {
+    "expected": [
+      3500,
+      35000
+    ],
+    "predicted": [],
+    "missing": [
+      3500,
+      35000
+    ],
+    "unexpected": [],
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_match": false
+  }
+}

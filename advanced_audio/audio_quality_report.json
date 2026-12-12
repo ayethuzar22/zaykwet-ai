@@ -1,0 +1,75 @@
+{
+  "source": "D:\\LiveSale\\test_audio.wav",
+  "profiles": {
+    "original": {
+      "duration_seconds": 26.471,
+      "sample_rate": 16000,
+      "rms_dbfs": -22.44,
+      "peak_dbfs": -1.89,
+      "clipping_percent": 0.0,
+      "dc_offset": -3.8e-05
+    },
+    "filtered": {
+      "duration_seconds": 26.471,
+      "sample_rate": 16000,
+      "rms_dbfs": -22.45,
+      "peak_dbfs": -1.9,
+      "clipping_percent": 0.0,
+      "dc_offset": 1e-06
+    },
+    "mild_enhanced": {
+      "duration_seconds": 26.471,
+      "sample_rate": 16000,
+      "rms_dbfs": -23.71,
+      "peak_dbfs": -3.0,
+      "clipping_percent": 0.0,
+      "dc_offset": 1e-06
+    },
+    "moderate_enhanced": {
+      "duration_seconds": 26.471,
+      "sample_rate": 16000,
+      "rms_dbfs": -23.93,
+      "peak_dbfs": -3.0,
+      "clipping_percent": 0.0,
+      "dc_offset": 1e-06
+    }
+  },
+  "speech_segments": [
+    {
+      "start_sample": 0,
+      "end_sample": 87808,
+      "start": 0.0,
+      "end": 5.488,
+      "duration": 5.488
+    },
+    {
+      "start_sample": 97024,
+      "end_sample": 126208,
+      "start": 6.064,
+      "end": 7.888,
+      "duration": 1.824
+    },
+    {
+      "start_sample": 201984,
+      "end_sample": 235264,
+      "start": 12.624,
+      "end": 14.704,
+      "duration": 2.08
+    },
+    {
+      "start_sample": 238336,
+      "end_sample": 330496,
+      "start": 14.896,
+      "end": 20.656,
+      "duration": 5.76
+    },
+    {
+      "start_sample": 363776,
+      "end_sample": 423532,
+      "start": 22.736,
+      "end": 26.471,
+      "duration": 3.735
+    }
+  ],
+  "errors": []
+}

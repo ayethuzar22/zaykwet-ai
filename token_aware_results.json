@@ -1,0 +1,40 @@
+[
+  {
+    "chunk_seconds": 10,
+    "inference_time": 40.59,
+    "rtf": 1.533,
+    "total_tokens": 516,
+    "invalid_unicode_segments": 0,
+    "near_limit_segments": 0,
+    "transcript": "လော့ သူရဲ့ ဆေးနှုန်းကရတော့ သုံးတော့ ငါရဲပေးဘူး ရိုးပါးမှာ ရူးဇိုး တစ်လုံး နဲ့ မှန်င ရာတော့ မျွားစရ်ထုတ် ပိုက်ဆံအိတ်လေးပါတယ် သူ့ ကာလာက် နှစ်မျိုးတွေ ရမှတယ် ဘရောင်း ဘရောင်း နဲ့ သက် ဒီ လက်ခ် နဲ့ မန်း",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.0,
+        "text": "လော့ သူရဲ့ ဆေးနှုန်းကရတော့ သုံးတော့ ငါရဲပေးဘူး ရိုးပါးမှာ ရူးဇိုး တစ်လုံး နဲ့ မှန်င",
+        "token_count": 222,
+        "near_token_limit": false,
+        "invalid_unicode": false,
+        "avg_logprob": -0.04399163533219307
+      },
+      {
+        "start": 10.0,
+        "end": 20.0,
+        "text": "ရာတော့ မျွားစရ်ထုတ် ပိုက်ဆံအိတ်လေးပါတယ် သူ့ ကာလာက် နှစ်မျိုးတွေ ရမှတယ်",
+        "token_count": 192,
+        "near_token_limit": false,
+        "invalid_unicode": false,
+        "avg_logprob": -0.04718728139610488
+      },
+      {
+        "start": 20.0,
+        "end": 26.47075,
+        "text": "ဘရောင်း ဘရောင်း နဲ့ သက် ဒီ လက်ခ် နဲ့ မန်း",
+        "token_count": 102,
+        "near_token_limit": false,
+        "invalid_unicode": false,
+        "avg_logprob": -0.024633166931786583
+      }
+    ]
+  }
+]
