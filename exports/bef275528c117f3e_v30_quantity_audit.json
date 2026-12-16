@@ -1,0 +1,7007 @@
+{
+  "final_count": 14,
+  "decisions": [
+    {
+      "track": 0,
+      "name": "Aye Thu Zar",
+      "reference": "B24",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 2208,
+          "time": 91.33568620537682,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 93.75,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 2208,
+          "time": 91.33568620537682,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2220,
+          "time": 91.83207580431909,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2220,
+          "time": 91.83207580431909,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 77.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2232,
+          "time": 92.32846540326135,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2232,
+          "time": 92.32846540326135,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2244,
+          "time": 92.82485500220362,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2244,
+          "time": 92.82485500220362,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2256,
+          "time": 93.32124460114588,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2256,
+          "time": 93.32124460114588,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2268,
+          "time": 93.81763420008815,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2268,
+          "time": 93.81763420008815,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2280,
+          "time": 94.31402379903041,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2280,
+          "time": 94.31402379903041,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2292,
+          "time": 94.81041339797268,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2292,
+          "time": 94.81041339797268,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 77.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2304,
+          "time": 95.30680299691494,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2304,
+          "time": 95.30680299691494,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 77.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2316,
+          "time": 95.80319259585721,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2316,
+          "time": 95.80319259585721,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2328,
+          "time": 96.29958219479947,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2328,
+          "time": 96.29958219479947,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 77.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2340,
+          "time": 96.79597179374174,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2340,
+          "time": 96.79597179374174,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2352,
+          "time": 97.292361392684,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2352,
+          "time": 97.292361392684,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 82.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2364,
+          "time": 97.78875099162627,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2364,
+          "time": 97.78875099162627,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 84.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2376,
+          "time": 98.28514059056853,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2376,
+          "time": 98.28514059056853,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2388,
+          "time": 98.7815301895108,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 94.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2388,
+          "time": 98.7815301895108,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2400,
+          "time": 99.27791978845306,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 2400,
+          "time": 99.27791978845306,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2412,
+          "time": 99.77430938739533,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2412,
+          "time": 99.77430938739533,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2424,
+          "time": 100.27069898633759,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 93.5,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 2424,
+          "time": 100.27069898633759,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 82.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2436,
+          "time": 100.76708858527986,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2436,
+          "time": 100.76708858527986,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2448,
+          "time": 101.26347818422212,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2448,
+          "time": 101.26347818422212,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 78.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2460,
+          "time": 101.7598677831644,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2472,
+          "time": 102.25625738210665,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2484,
+          "time": 102.75264698104893,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 94.25,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 2484,
+          "time": 102.75264698104893,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 73.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2496,
+          "time": 103.24903657999118,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2496,
+          "time": 103.24903657999118,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2508,
+          "time": 103.74542617893346,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2508,
+          "time": 103.74542617893346,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2520,
+          "time": 104.24181577787571,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2520,
+          "time": 104.24181577787571,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.5,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2532,
+          "time": 104.73820537681799,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2532,
+          "time": 104.73820537681799,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2544,
+          "time": 105.23459497576025,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2544,
+          "time": 105.23459497576025,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 82.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2556,
+          "time": 105.73098457470252,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2556,
+          "time": 105.73098457470252,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2568,
+          "time": 106.22737417364478,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 76.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2568,
+          "time": 106.22737417364478,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2580,
+          "time": 106.72376377258705,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 85.75,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 2580,
+          "time": 106.72376377258705,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2592,
+          "time": 107.2201533715293,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 84.5,
+          "y": 0.7672558922558923,
+          "visual": null
+        },
+        {
+          "frame": 2592,
+          "time": 107.2201533715293,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 84.0,
+          "y": 0.7676767676767676,
+          "visual": null
+        },
+        {
+          "frame": 2604,
+          "time": 107.71654297047158,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 78.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2616,
+          "time": 108.21293256941384,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 93.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2616,
+          "time": 108.21293256941384,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.75,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2628,
+          "time": 108.70932216835611,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 83.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2628,
+          "time": 108.70932216835611,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2640,
+          "time": 109.20571176729837,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.5,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2640,
+          "time": 109.20571176729837,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2652,
+          "time": 109.70210136624064,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.75,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 2652,
+          "time": 109.70210136624064,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2664,
+          "time": 110.1984909651829,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.25,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2664,
+          "time": 110.1984909651829,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2676,
+          "time": 110.69488056412517,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.5,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2676,
+          "time": 110.69488056412517,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2688,
+          "time": 111.19127016306743,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 84.25,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2688,
+          "time": 111.19127016306743,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2700,
+          "time": 111.6876597620097,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2700,
+          "time": 111.6876597620097,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2712,
+          "time": 112.18404936095196,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 95.0,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 2712,
+          "time": 112.18404936095196,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2724,
+          "time": 112.68043895989423,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 2724,
+          "time": 112.68043895989423,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2736,
+          "time": 113.17682855883649,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 83.75,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2736,
+          "time": 113.17682855883649,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 76.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2748,
+          "time": 113.67321815777876,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.25,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 2760,
+          "time": 114.16960775672102,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.75,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2772,
+          "time": 114.6659973556633,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 85.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2784,
+          "time": 115.16238695460555,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2796,
+          "time": 115.65877655354782,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2808,
+          "time": 116.15516615249008,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 83.75,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2820,
+          "time": 116.65155575143235,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 84.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2832,
+          "time": 117.14794535037461,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 74.25,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 2832,
+          "time": 117.14794535037461,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 78.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2844,
+          "time": 117.64433494931689,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 85.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2856,
+          "time": 118.14072454825914,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2880,
+          "time": 119.13350374614367,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.0,
+          "y": 0.6300505050505051,
+          "visual": null
+        },
+        {
+          "frame": 2892,
+          "time": 119.62989334508595,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2904,
+          "time": 120.1262829440282,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2916,
+          "time": 120.62267254297048,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2928,
+          "time": 121.11906214191274,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2940,
+          "time": 121.61545174085501,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2952,
+          "time": 122.11184133979727,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2964,
+          "time": 122.60823093873954,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 94.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2976,
+          "time": 123.1046205376818,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2988,
+          "time": 123.60101013662407,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3000,
+          "time": 124.09739973556633,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3012,
+          "time": 124.5937893345086,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 79.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3024,
+          "time": 125.09017893345086,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 85.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3036,
+          "time": 125.58656853239313,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3048,
+          "time": 126.08295813133539,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 87.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3060,
+          "time": 126.57934773027766,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 93.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3072,
+          "time": 127.07573732921992,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3084,
+          "time": 127.57212692816219,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 93.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3096,
+          "time": 128.06851652710446,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3108,
+          "time": 128.5649061260467,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3120,
+          "time": 129.06129572498898,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 83.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3132,
+          "time": 129.55768532393125,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3144,
+          "time": 130.05407492287353,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3156,
+          "time": 130.55046452181577,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3168,
+          "time": 131.04685412075804,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3180,
+          "time": 131.5432437197003,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3192,
+          "time": 132.0396333186426,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3204,
+          "time": 132.53602291758483,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3216,
+          "time": 133.0324125165271,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 86.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3228,
+          "time": 133.52880211546938,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3240,
+          "time": 134.02519171441165,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3264,
+          "time": 135.01797091229616,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 82.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3276,
+          "time": 135.51436051123844,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3288,
+          "time": 136.0107501101807,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 78.25,
+          "y": 0.4911616161616162,
+          "visual": null
+        },
+        {
+          "frame": 3396,
+          "time": 140.47825650066108,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 92.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 3432,
+          "time": 141.9674252974879,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.5,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 3576,
+          "time": 147.92410048479508,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.75,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 3624,
+          "time": 149.90965888056414,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 3660,
+          "time": 151.39882767739093,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 3756,
+          "time": 155.36994446892905,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 80.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 4056,
+          "time": 167.7796844424857,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 4068,
+          "time": 168.27607404142793,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 89.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 4080,
+          "time": 168.7724636403702,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 82.5,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 4548,
+          "time": 188.13165799911857,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.15361952861952863,
+          "visual": null
+        },
+        {
+          "frame": 4572,
+          "time": 189.1244371970031,
+          "stamp": 91,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 82.5,
+          "y": 0.1531986531986532,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 1,
+      "name": "MoeMoe Aye",
+      "reference": "PRICE:9000",
+      "quantity": 2,
+      "status": "explicit_agreement",
+      "observations": [
+        {
+          "frame": 2904,
+          "time": 120.1262829440282,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 64.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 2916,
+          "time": 120.62267254297048,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.66666666666667,
+          "y": 0.9271885521885522,
+          "visual": null
+        },
+        {
+          "frame": 2928,
+          "time": 121.11906214191274,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 80.66666666666667,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 2952,
+          "time": 122.11184133979727,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 55.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 2952,
+          "time": 122.11184133979727,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 2964,
+          "time": 122.60823093873954,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3012,
+          "time": 124.5937893345086,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3048,
+          "time": 126.08295813133539,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 81.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3060,
+          "time": 126.57934773027766,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 81.66666666666667,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3120,
+          "time": 129.06129572498898,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.33333333333333,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3132,
+          "time": 129.55768532393125,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 79.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3132,
+          "time": 129.55768532393125,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.66666666666667,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3156,
+          "time": 130.55046452181577,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 76.0,
+          "y": 0.9271885521885522,
+          "visual": null
+        },
+        {
+          "frame": 3156,
+          "time": 130.55046452181577,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 72.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3180,
+          "time": 131.5432437197003,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3192,
+          "time": 132.0396333186426,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 73.33333333333333,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3204,
+          "time": 132.53602291758483,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 71.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3228,
+          "time": 133.52880211546938,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 75.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3228,
+          "time": 133.52880211546938,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 76.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3252,
+          "time": 134.5215813133539,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.66666666666667,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3276,
+          "time": 135.51436051123844,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 78.66666666666667,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 3276,
+          "time": 135.51436051123844,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 68.33333333333333,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 3288,
+          "time": 136.0107501101807,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 74.25,
+          "y": 0.8775252525252525,
+          "visual": null
+        },
+        {
+          "frame": 3288,
+          "time": 136.0107501101807,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.66666666666667,
+          "y": 0.8779461279461279,
+          "visual": null
+        },
+        {
+          "frame": 3300,
+          "time": 136.50713970912295,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 74.66666666666667,
+          "y": 0.7348484848484849,
+          "visual": null
+        },
+        {
+          "frame": 3336,
+          "time": 137.99630850594977,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 81.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3348,
+          "time": 138.492698104892,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 81.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3372,
+          "time": 139.48547730277656,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3396,
+          "time": 140.47825650066108,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3408,
+          "time": 140.97464609960335,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 75.66666666666667,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3444,
+          "time": 142.46381489643014,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 64.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3456,
+          "time": 142.9602044953724,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 90.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3468,
+          "time": 143.45659409431468,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.0,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 3480,
+          "time": 143.95298369325695,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3492,
+          "time": 144.4493732921992,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 66.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3492,
+          "time": 144.4493732921992,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 86.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3504,
+          "time": 144.94576289114147,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3504,
+          "time": 144.94576289114147,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 79.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3540,
+          "time": 146.43493168796826,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 72.66666666666667,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3552,
+          "time": 146.93132128691053,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 78.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3588,
+          "time": 148.42049008373732,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 79.66666666666667,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 3600,
+          "time": 148.9168796826796,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 61.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3600,
+          "time": 148.9168796826796,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 68.0,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 3612,
+          "time": 149.41326928162187,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3612,
+          "time": 149.41326928162187,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3624,
+          "time": 149.90965888056414,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3636,
+          "time": 150.40604847950638,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 75.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3648,
+          "time": 150.90243807844865,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.33333333333333,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3660,
+          "time": 151.39882767739093,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 68.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3684,
+          "time": 152.39160687527544,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.66666666666667,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3684,
+          "time": 152.39160687527544,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 80.33333333333333,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 3696,
+          "time": 152.88799647421772,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3696,
+          "time": 152.88799647421772,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 79.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3732,
+          "time": 154.3771652710445,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 75.66666666666667,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3744,
+          "time": 154.87355486998678,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 75.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3744,
+          "time": 154.87355486998678,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 78.33333333333333,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3768,
+          "time": 155.86633406787132,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.66666666666667,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3768,
+          "time": 155.86633406787132,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 64.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3780,
+          "time": 156.36272366681357,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 61.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3792,
+          "time": 156.85911326575584,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 69.33333333333333,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3828,
+          "time": 158.34828206258263,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 74.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3840,
+          "time": 158.8446716615249,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 67.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3840,
+          "time": 158.8446716615249,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3876,
+          "time": 160.3338404583517,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 74.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3888,
+          "time": 160.83023005729396,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 65.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3888,
+          "time": 160.83023005729396,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 81.66666666666667,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3900,
+          "time": 161.32661965623623,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 3912,
+          "time": 161.8230092551785,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.7424242424242424,
+          "visual": null
+        },
+        {
+          "frame": 3948,
+          "time": 163.3121780520053,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.66666666666667,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3960,
+          "time": 163.80856765094757,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 67.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3972,
+          "time": 164.3049572498898,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3984,
+          "time": 164.80134684883208,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 75.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 3984,
+          "time": 164.80134684883208,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.66666666666667,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 3996,
+          "time": 165.29773644777435,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 65.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4008,
+          "time": 165.79412604671663,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 74.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4020,
+          "time": 166.29051564565887,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 72.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 4032,
+          "time": 166.78690524460114,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 86.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4032,
+          "time": 166.78690524460114,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.66666666666667,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 4044,
+          "time": 167.28329484354342,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4044,
+          "time": 167.28329484354342,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.33333333333333,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 4080,
+          "time": 168.7724636403702,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.66666666666667,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4104,
+          "time": 169.76524283825475,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 57.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4104,
+          "time": 169.76524283825475,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 66.33333333333333,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 4116,
+          "time": 170.261632437197,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 81.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4140,
+          "time": 171.25441163508154,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 60.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4164,
+          "time": 172.24719083296606,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4200,
+          "time": 173.73635962979287,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 74.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4224,
+          "time": 174.7291388276774,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 79.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4236,
+          "time": 175.22552842661966,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4248,
+          "time": 175.72191802556193,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 80.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4272,
+          "time": 176.71469722344645,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4296,
+          "time": 177.707476421331,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 4320,
+          "time": 178.7002556192155,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 78.33333333333333,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4344,
+          "time": 179.69303481710006,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 4356,
+          "time": 180.1894244160423,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 4380,
+          "time": 181.18220361392684,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 57.666666666666664,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 4392,
+          "time": 181.67859321286912,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 68.33333333333333,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 4416,
+          "time": 182.67137241075363,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 87.0,
+          "y": 0.5404040404040404,
+          "visual": null
+        },
+        {
+          "frame": 4464,
+          "time": 184.6569308065227,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.0,
+          "y": 0.5404040404040404,
+          "visual": null
+        },
+        {
+          "frame": 4512,
+          "time": 186.64248920229176,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.5391414141414141,
+          "visual": null
+        },
+        {
+          "frame": 4548,
+          "time": 188.13165799911857,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.539983164983165,
+          "visual": null
+        },
+        {
+          "frame": 4620,
+          "time": 191.10999559277215,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 78.0,
+          "y": 0.5075757575757576,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 2,
+      "name": "Aye Thu Zar",
+      "reference": "D14",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 4632,
+          "time": 191.60638519171442,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 78.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4632,
+          "time": 191.60638519171442,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4656,
+          "time": 192.59916438959894,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 73.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4656,
+          "time": 192.59916438959894,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 4668,
+          "time": 193.0955539885412,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4668,
+          "time": 193.0955539885412,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 4680,
+          "time": 193.59194358748348,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 78.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4680,
+          "time": 193.59194358748348,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4692,
+          "time": 194.08833318642576,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4692,
+          "time": 194.08833318642576,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 65.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4704,
+          "time": 194.584722785368,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4704,
+          "time": 194.584722785368,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 4716,
+          "time": 195.08111238431027,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4716,
+          "time": 195.08111238431027,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 85.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4728,
+          "time": 195.57750198325255,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4728,
+          "time": 195.57750198325255,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 4740,
+          "time": 196.07389158219482,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4740,
+          "time": 196.07389158219482,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 74.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4752,
+          "time": 196.57028118113706,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4752,
+          "time": 196.57028118113706,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 61.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4764,
+          "time": 197.06667078007933,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4764,
+          "time": 197.06667078007933,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4776,
+          "time": 197.5630603790216,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 78.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4776,
+          "time": 197.5630603790216,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 4788,
+          "time": 198.05944997796388,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 79.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4788,
+          "time": 198.05944997796388,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 84.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4800,
+          "time": 198.55583957690612,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 77.8,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4800,
+          "time": 198.55583957690612,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4812,
+          "time": 199.0522291758484,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4812,
+          "time": 199.0522291758484,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 75.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4824,
+          "time": 199.54861877479067,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4824,
+          "time": 199.54861877479067,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4836,
+          "time": 200.04500837373294,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7840909090909091,
+          "visual": null
+        },
+        {
+          "frame": 4848,
+          "time": 200.54139797267518,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4860,
+          "time": 201.03778757161746,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4872,
+          "time": 201.53417717055973,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4872,
+          "time": 201.53417717055973,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4884,
+          "time": 202.030566769502,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 4884,
+          "time": 202.030566769502,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.75,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4896,
+          "time": 202.52695636844425,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 4896,
+          "time": 202.52695636844425,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 75.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4908,
+          "time": 203.02334596738652,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4920,
+          "time": 203.5197355663288,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 4932,
+          "time": 204.01612516527106,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4944,
+          "time": 204.5125147642133,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4956,
+          "time": 205.00890436315558,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4968,
+          "time": 205.50529396209785,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.5,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 4968,
+          "time": 205.50529396209785,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4980,
+          "time": 206.00168356104012,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4992,
+          "time": 206.49807315998237,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5004,
+          "time": 206.99446275892464,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5016,
+          "time": 207.4908523578669,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5028,
+          "time": 207.98724195680919,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 85.0,
+          "y": 0.7348484848484849,
+          "visual": null
+        },
+        {
+          "frame": 5028,
+          "time": 207.98724195680919,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 5040,
+          "time": 208.48363155575143,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5052,
+          "time": 208.9800211546937,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 5052,
+          "time": 208.9800211546937,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5064,
+          "time": 209.47641075363597,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 5064,
+          "time": 209.47641075363597,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5076,
+          "time": 209.97280035257825,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 5076,
+          "time": 209.97280035257825,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5088,
+          "time": 210.4691899515205,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5088,
+          "time": 210.4691899515205,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5100,
+          "time": 210.96557955046276,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 84.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5100,
+          "time": 210.96557955046276,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5112,
+          "time": 211.46196914940504,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 5112,
+          "time": 211.46196914940504,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5124,
+          "time": 211.9583587483473,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5136,
+          "time": 212.45474834728955,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 85.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5136,
+          "time": 212.45474834728955,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5148,
+          "time": 212.95113794623182,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 92.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 5148,
+          "time": 212.95113794623182,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5160,
+          "time": 213.4475275451741,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.25,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5172,
+          "time": 213.94391714411637,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5184,
+          "time": 214.4403067430586,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5196,
+          "time": 214.9366963420009,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5208,
+          "time": 215.43308594094316,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5220,
+          "time": 215.92947553988543,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 85.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5232,
+          "time": 216.42586513882767,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5244,
+          "time": 216.92225473776995,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5256,
+          "time": 217.41864433671222,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5268,
+          "time": 217.9150339356545,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5280,
+          "time": 218.41142353459674,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5292,
+          "time": 218.907813133539,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.75,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5304,
+          "time": 219.40420273248128,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5316,
+          "time": 219.90059233142355,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 85.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 5328,
+          "time": 220.3969819303658,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5352,
+          "time": 221.38976112825034,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 87.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5364,
+          "time": 221.88615072719261,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5376,
+          "time": 222.38254032613486,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5412,
+          "time": 223.87170912296168,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5424,
+          "time": 224.36809872190392,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5436,
+          "time": 224.8644883208462,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 57.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5448,
+          "time": 225.36087791978846,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5460,
+          "time": 225.85726751873074,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5472,
+          "time": 226.35365711767298,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5484,
+          "time": 226.85004671661525,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 89.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5496,
+          "time": 227.34643631555753,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5520,
+          "time": 228.33921551344204,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5532,
+          "time": 228.83560511238431,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5544,
+          "time": 229.3319947113266,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5556,
+          "time": 229.82838431026886,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5568,
+          "time": 230.3247739092111,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5580,
+          "time": 230.82116350815338,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 81.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5592,
+          "time": 231.31755310709565,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5604,
+          "time": 231.81394270603792,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 91.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5616,
+          "time": 232.31033230498016,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 85.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 3,
+      "name": "MoeMoe Aye",
+      "reference": "B24",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 1536,
+          "time": 63.53786866460996,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 82.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1548,
+          "time": 64.03425826355223,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 86.66666666666667,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 1560,
+          "time": 64.53064786249449,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 85.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1560,
+          "time": 64.53064786249449,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 82.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1572,
+          "time": 65.02703746143676,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 67.66666666666667,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 1572,
+          "time": 65.02703746143676,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 78.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1584,
+          "time": 65.52342706037902,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 1584,
+          "time": 65.52342706037902,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 71.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1596,
+          "time": 66.0198166593213,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 73.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 1596,
+          "time": 66.0198166593213,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 79.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1608,
+          "time": 66.51620625826355,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 83.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1608,
+          "time": 66.51620625826355,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 91.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1620,
+          "time": 67.01259585720582,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 87.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1620,
+          "time": 67.01259585720582,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 82.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1632,
+          "time": 67.50898545614808,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1632,
+          "time": 67.50898545614808,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 82.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1644,
+          "time": 68.00537505509035,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1644,
+          "time": 68.00537505509035,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 73.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1656,
+          "time": 68.50176465403261,
+          "stamp": 63,
+          "name": "MoeMoeAye",
+          "text": "B24",
+          "quality": 91.5,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1668,
+          "time": 68.99815425297489,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 91.33333333333333,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1680,
+          "time": 69.49454385191714,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 81.33333333333333,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1680,
+          "time": 69.49454385191714,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 92.33333333333333,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1692,
+          "time": 69.99093345085942,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 86.66666666666667,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 1692,
+          "time": 69.99093345085942,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1704,
+          "time": 70.48732304980167,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 82.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1716,
+          "time": 70.98371264874395,
+          "stamp": 63,
+          "name": "MoeMoe Aye _",
+          "text": "B24",
+          "quality": 78.0,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1716,
+          "time": 70.98371264874395,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 90.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1728,
+          "time": 71.4801022476862,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 82.66666666666667,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 1728,
+          "time": 71.4801022476862,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 93.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1740,
+          "time": 71.97649184662848,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 67.66666666666667,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 1740,
+          "time": 71.97649184662848,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 93.33333333333333,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1752,
+          "time": 72.47288144557074,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 73.66666666666667,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1752,
+          "time": 72.47288144557074,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 86.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1764,
+          "time": 72.96927104451301,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 88.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1776,
+          "time": 73.46566064345527,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 93.33333333333333,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 1776,
+          "time": 73.46566064345527,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 86.33333333333333,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1788,
+          "time": 73.96205024239754,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1788,
+          "time": 73.96205024239754,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1800,
+          "time": 74.4584398413398,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 84.33333333333333,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 1800,
+          "time": 74.4584398413398,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1812,
+          "time": 74.95482944028207,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 84.33333333333333,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1812,
+          "time": 74.95482944028207,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 87.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1824,
+          "time": 75.45121903922433,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 76.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1848,
+          "time": 76.44399823710886,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 88.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1860,
+          "time": 76.94038783605113,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 87.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1872,
+          "time": 77.43677743499339,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 93.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1884,
+          "time": 77.93316703393566,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1896,
+          "time": 78.42955663287792,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1908,
+          "time": 78.92594623182019,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 81.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1920,
+          "time": 79.42233583076245,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 81.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1932,
+          "time": 79.91872542970472,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 87.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1944,
+          "time": 80.41511502864698,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 79.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1956,
+          "time": 80.91150462758925,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 90.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1968,
+          "time": 81.40789422653151,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 93.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1980,
+          "time": 81.90428382547378,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1992,
+          "time": 82.40067342441604,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 93.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2004,
+          "time": 82.89706302335831,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2016,
+          "time": 83.39345262230057,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 89.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2028,
+          "time": 83.88984222124284,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 91.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2040,
+          "time": 84.3862318201851,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 84.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2064,
+          "time": 85.37901101806963,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 81.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2076,
+          "time": 85.8754006170119,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2088,
+          "time": 86.37179021595416,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2100,
+          "time": 86.86817981489644,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 84.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2112,
+          "time": 87.3645694138387,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2124,
+          "time": 87.86095901278097,
+          "stamp": 63,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 91.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 4,
+      "name": "MoeMoe Aye",
+      "reference": "A16",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 2604,
+          "time": 107.71654297047158,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 80.66666666666667,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 2616,
+          "time": 108.21293256941384,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 81.33333333333333,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 2640,
+          "time": 109.20571176729837,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 63.666666666666664,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2652,
+          "time": 109.70210136624064,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 73.66666666666667,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2676,
+          "time": 110.69488056412517,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 85.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2688,
+          "time": 111.19127016306743,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 65.0,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 2700,
+          "time": 111.6876597620097,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 71.66666666666667,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 2712,
+          "time": 112.18404936095196,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 82.33333333333333,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 2736,
+          "time": 113.17682855883649,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 84.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2736,
+          "time": 113.17682855883649,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 71.66666666666667,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2772,
+          "time": 114.6659973556633,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 67.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2784,
+          "time": 115.16238695460555,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 71.33333333333333,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2808,
+          "time": 116.15516615249008,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 75.33333333333333,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2820,
+          "time": 116.65155575143235,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 55.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 2820,
+          "time": 116.65155575143235,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 78.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2844,
+          "time": 117.64433494931689,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 71.33333333333333,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2856,
+          "time": 118.14072454825914,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 79.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2868,
+          "time": 118.63711414720142,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 84.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 2904,
+          "time": 120.1262829440282,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 50.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2928,
+          "time": 121.11906214191274,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 46.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 2988,
+          "time": 123.60101013662407,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 65.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3012,
+          "time": 124.5937893345086,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 72.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 3024,
+          "time": 125.09017893345086,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 85.33333333333333,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 3024,
+          "time": 125.09017893345086,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 83.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3036,
+          "time": 125.58656853239313,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 56.333333333333336,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3048,
+          "time": 126.08295813133539,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 78.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3072,
+          "time": 127.07573732921992,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 84.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3084,
+          "time": 127.57212692816219,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 73.33333333333333,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 3096,
+          "time": 128.06851652710446,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 74.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3120,
+          "time": 129.06129572498898,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 61.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3156,
+          "time": 130.55046452181577,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 78.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3204,
+          "time": 132.53602291758483,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 81.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 3216,
+          "time": 133.0324125165271,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 74.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3228,
+          "time": 133.52880211546938,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 77.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 3228,
+          "time": 133.52880211546938,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 45.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3240,
+          "time": 134.02519171441165,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 78.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3264,
+          "time": 135.01797091229616,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 73.33333333333333,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3264,
+          "time": 135.01797091229616,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 71.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3276,
+          "time": 135.51436051123844,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 57.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 3576,
+          "time": 147.92410048479508,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 85.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3612,
+          "time": 149.41326928162187,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 74.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3852,
+          "time": 159.34106126046717,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 83.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 3936,
+          "time": 162.81578845306302,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 81.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4092,
+          "time": 169.26885323931248,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 70.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4104,
+          "time": 169.76524283825475,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 52.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4116,
+          "time": 170.261632437197,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 45.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4212,
+          "time": 174.23274922873512,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 64.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4272,
+          "time": 176.71469722344645,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 73.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4284,
+          "time": 177.21108682238872,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 79.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 4368,
+          "time": 180.68581401498457,
+          "stamp": 107,
+          "name": "MoeMoe Aye",
+          "text": "A16",
+          "quality": 61.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 5,
+      "name": "MoeMoe Aye",
+      "reference": "C12",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 5916,
+          "time": 244.7200722785368,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5916,
+          "time": 244.7200722785368,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.33333333333333,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 5928,
+          "time": 245.21646187747908,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5928,
+          "time": 245.21646187747908,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 69.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 5940,
+          "time": 245.71285147642135,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5940,
+          "time": 245.71285147642135,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 55.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 5952,
+          "time": 246.2092410753636,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5952,
+          "time": 246.2092410753636,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 94.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 5964,
+          "time": 246.70563067430587,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5964,
+          "time": 246.70563067430587,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5976,
+          "time": 247.20202027324814,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 5988,
+          "time": 247.6984098721904,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6000,
+          "time": 248.19479947113265,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6000,
+          "time": 248.19479947113265,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6012,
+          "time": 248.69118907007493,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 94.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6012,
+          "time": 248.69118907007493,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6024,
+          "time": 249.1875786690172,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6024,
+          "time": 249.1875786690172,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6036,
+          "time": 249.68396826795947,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6036,
+          "time": 249.68396826795947,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.33333333333333,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 6048,
+          "time": 250.18035786690172,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6060,
+          "time": 250.676747465844,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6060,
+          "time": 250.676747465844,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.66666666666667,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 6072,
+          "time": 251.17313706478626,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6084,
+          "time": 251.66952666372853,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6084,
+          "time": 251.66952666372853,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 6096,
+          "time": 252.16591626267078,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.66666666666667,
+          "y": 0.7436868686868687,
+          "visual": null
+        },
+        {
+          "frame": 6108,
+          "time": 252.66230586161305,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 6108,
+          "time": 252.66230586161305,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 94.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6120,
+          "time": 253.15869546055532,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6132,
+          "time": 253.6550850594976,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6144,
+          "time": 254.15147465843984,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6156,
+          "time": 254.6478642573821,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6168,
+          "time": 255.14425385632438,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.33333333333333,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6180,
+          "time": 255.64064345526666,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6192,
+          "time": 256.1370330542089,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6204,
+          "time": 256.6334226531512,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 94.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 6204,
+          "time": 256.6334226531512,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6216,
+          "time": 257.1298122520934,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 73.33333333333333,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 6228,
+          "time": 257.6262018510357,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 91.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 6240,
+          "time": 258.12259144997796,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 84.0,
+          "y": 0.6675084175084175,
+          "visual": null
+        },
+        {
+          "frame": 6240,
+          "time": 258.12259144997796,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 92.33333333333333,
+          "y": 0.6679292929292929,
+          "visual": null
+        },
+        {
+          "frame": 6252,
+          "time": 258.61898104892026,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 93.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 6264,
+          "time": 259.1153706478625,
+          "stamp": 243,
+          "name": "MoeMoeAye",
+          "text": "C12",
+          "quality": 90.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 6264,
+          "time": 259.1153706478625,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 85.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 6276,
+          "time": 259.61176024680475,
+          "stamp": 243,
+          "name": "MoeMoeAye",
+          "text": "C12",
+          "quality": 92.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 6276,
+          "time": 259.61176024680475,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 89.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 6288,
+          "time": 260.10814984574705,
+          "stamp": 243,
+          "name": "MoeMoe Aye",
+          "text": "C12",
+          "quality": 90.0,
+          "y": 0.4532828282828283,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 6,
+      "name": "MoeMoe Aye",
+      "reference": "C56",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 96,
+          "time": 3.9711167915381225,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.66666666666667,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 96,
+          "time": 3.9711167915381225,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.66666666666667,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 108,
+          "time": 4.467506390480388,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 108,
+          "time": 4.467506390480388,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 120,
+          "time": 4.963895989422653,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 120,
+          "time": 4.963895989422653,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.33333333333333,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 132,
+          "time": 5.460285588364918,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 132,
+          "time": 5.460285588364918,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.33333333333333,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 144,
+          "time": 5.956675187307184,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.33333333333333,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 144,
+          "time": 5.956675187307184,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 156,
+          "time": 6.453064786249449,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.33333333333333,
+          "y": 0.7356902356902357,
+          "visual": null
+        },
+        {
+          "frame": 156,
+          "time": 6.453064786249449,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 89.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 168,
+          "time": 6.949454385191714,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 180,
+          "time": 7.44584398413398,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 85.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 192,
+          "time": 7.942233583076245,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.33333333333333,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 204,
+          "time": 8.43862318201851,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 216,
+          "time": 8.935012780960776,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 228,
+          "time": 9.43140237990304,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 240,
+          "time": 9.927791978845306,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 87.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 252,
+          "time": 10.424181577787571,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 90.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 264,
+          "time": 10.920571176729837,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 276,
+          "time": 11.416960775672102,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 89.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 288,
+          "time": 11.913350374614367,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 300,
+          "time": 12.409739973556633,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 312,
+          "time": 12.906129572498898,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 81.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 324,
+          "time": 13.402519171441163,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 336,
+          "time": 13.898908770383429,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 348,
+          "time": 14.395298369325694,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 92.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 360,
+          "time": 14.89168796826796,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 87.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 372,
+          "time": 15.388077567210225,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 384,
+          "time": 15.88446716615249,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 396,
+          "time": 16.380856765094755,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 93.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 408,
+          "time": 16.87724636403702,
+          "stamp": 2,
+          "name": "MoeMoe Aye",
+          "text": "C56",
+          "quality": 94.33333333333333,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 7,
+      "name": "MoeMoe Aye",
+      "reference": "PRICE:9000",
+      "quantity": 2,
+      "status": "explicit_agreement",
+      "observations": [
+        {
+          "frame": 1080,
+          "time": 44.67506390480388,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1092,
+          "time": 45.17145350374614,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1116,
+          "time": 46.164232701630674,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 90.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1152,
+          "time": 47.65340149845747,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1152,
+          "time": 47.65340149845747,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1164,
+          "time": 48.149791097399735,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1176,
+          "time": 48.646180696342,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1200,
+          "time": 49.63895989422653,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 84.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1224,
+          "time": 50.63173909211106,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 83.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1224,
+          "time": 50.63173909211106,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1248,
+          "time": 51.62451828999559,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 84.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1260,
+          "time": 52.12090788893786,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 76.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1284,
+          "time": 53.11368708682239,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 91.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1296,
+          "time": 53.61007668576465,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.9276094276094277,
+          "visual": null
+        },
+        {
+          "frame": 1296,
+          "time": 53.61007668576465,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 88.0,
+          "y": 0.928030303030303,
+          "visual": null
+        },
+        {
+          "frame": 1308,
+          "time": 54.10646628470692,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.8964646464646465,
+          "visual": null
+        },
+        {
+          "frame": 1320,
+          "time": 54.602855883649184,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 91.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1332,
+          "time": 55.09924548259145,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 87.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1332,
+          "time": 55.09924548259145,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 90.0,
+          "y": 0.7344276094276094,
+          "visual": null
+        },
+        {
+          "frame": 1368,
+          "time": 56.588414279418245,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1368,
+          "time": 56.588414279418245,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 89.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 1380,
+          "time": 57.08480387836051,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 65.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1392,
+          "time": 57.581193477302776,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1404,
+          "time": 58.07758307624504,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 70.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1416,
+          "time": 58.573972675187306,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 82.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        },
+        {
+          "frame": 1416,
+          "time": 58.573972675187306,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 91.0,
+          "y": 0.734006734006734,
+          "visual": null
+        },
+        {
+          "frame": 1440,
+          "time": 59.56675187307184,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 90.0,
+          "y": 0.5404040404040404,
+          "visual": null
+        },
+        {
+          "frame": 1464,
+          "time": 60.55953107095637,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 76.0,
+          "y": 0.5404040404040404,
+          "visual": null
+        },
+        {
+          "frame": 1488,
+          "time": 61.5523102688409,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 60.0,
+          "y": 0.5404040404040404,
+          "visual": null
+        },
+        {
+          "frame": 1512,
+          "time": 62.54508946672543,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.5404040404040404,
+          "visual": null
+        },
+        {
+          "frame": 1524,
+          "time": 63.041479065667694,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 85.0,
+          "y": 0.4898989898989899,
+          "visual": null
+        },
+        {
+          "frame": 1560,
+          "time": 64.53064786249449,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 53.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 1572,
+          "time": 65.02703746143676,
+          "stamp": 44,
+          "name": "MoeMoe Aye",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 77.0,
+          "y": 0.34595959595959597,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 8,
+      "name": "MoeMoe Aye",
+      "reference": "A12",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 720,
+          "time": 29.78337593653592,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 80.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 744,
+          "time": 30.77615513442045,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 88.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 756,
+          "time": 31.272544733362714,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 79.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 768,
+          "time": 31.76893433230498,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 82.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 780,
+          "time": 32.265323931247245,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 82.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 792,
+          "time": 32.76171353018951,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 82.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 804,
+          "time": 33.258103129131776,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 83.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 840,
+          "time": 34.74727192595857,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 79.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 852,
+          "time": 35.24366152490084,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 75.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 864,
+          "time": 35.7400511238431,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 70.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 888,
+          "time": 36.73283032172763,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 87.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 900,
+          "time": 37.2292199206699,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 87.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 924,
+          "time": 38.22199911855443,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 80.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 936,
+          "time": 38.718388717496694,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 89.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 948,
+          "time": 39.21477831643896,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 88.0,
+          "y": 0.9288720538720538,
+          "visual": null
+        },
+        {
+          "frame": 960,
+          "time": 39.711167915381225,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 86.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 972,
+          "time": 40.20755751432349,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 81.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 984,
+          "time": 40.703947113265755,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 75.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1008,
+          "time": 41.696726311150286,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 65.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1020,
+          "time": 42.19311591009255,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 72.0,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1020,
+          "time": 42.19311591009255,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 76.0,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 1032,
+          "time": 42.68950550903482,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 78.0,
+          "y": 0.7352693602693603,
+          "visual": null
+        },
+        {
+          "frame": 1056,
+          "time": 43.68228470691935,
+          "stamp": 29,
+          "name": "MoeMoe Aye",
+          "text": "A12",
+          "quality": 88.0,
+          "y": 0.7356902356902357,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 9,
+      "name": "Aye Thu Zar",
+      "reference": "C56",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 468,
+          "time": 19.359194358748347,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 468,
+          "time": 19.359194358748347,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 480,
+          "time": 19.855583957690612,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 480,
+          "time": 19.855583957690612,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.0,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 492,
+          "time": 20.351973556632878,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 492,
+          "time": 20.351973556632878,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.25,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 504,
+          "time": 20.848363155575143,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 504,
+          "time": 20.848363155575143,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 84.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 516,
+          "time": 21.34475275451741,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 528,
+          "time": 21.841142353459674,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 528,
+          "time": 21.841142353459674,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 93.75,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 540,
+          "time": 22.33753195240194,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 540,
+          "time": 22.33753195240194,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.0,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 552,
+          "time": 22.833921551344204,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 552,
+          "time": 22.833921551344204,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.75,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 564,
+          "time": 23.33031115028647,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.25,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 564,
+          "time": 23.33031115028647,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.5,
+          "y": 0.9301346801346801,
+          "visual": null
+        },
+        {
+          "frame": 576,
+          "time": 23.826700749228735,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.75,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 576,
+          "time": 23.826700749228735,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.5,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 588,
+          "time": 24.323090348171,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 94.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 588,
+          "time": 24.323090348171,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 600,
+          "time": 24.819479947113265,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.0,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 600,
+          "time": 24.819479947113265,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 95.0,
+          "y": 0.9297138047138047,
+          "visual": null
+        },
+        {
+          "frame": 612,
+          "time": 25.31586954605553,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 93.5,
+          "y": 0.36742424242424243,
+          "visual": null
+        },
+        {
+          "frame": 684,
+          "time": 28.294207139709123,
+          "stamp": 18,
+          "name": "Aye Thu Zar",
+          "text": "C56",
+          "quality": 93.0,
+          "y": 0.36742424242424243,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 10,
+      "name": "MoeMoe Aye",
+      "reference": "PRICE:20000",
+      "quantity": 1,
+      "status": "explicit_agreement",
+      "observations": [
+        {
+          "frame": 5352,
+          "time": 221.38976112825034,
+          "stamp": 220,
+          "name": "MoeMoe Aye",
+          "text": "20000ကျပ် 1ဘူးယူ",
+          "quality": 86.5,
+          "y": 0.9267676767676768,
+          "visual": null
+        },
+        {
+          "frame": 5364,
+          "time": 221.88615072719261,
+          "stamp": 220,
+          "name": "MoeMoe Aye",
+          "text": "20000ကျပ် 1ဘူးယူ",
+          "quality": 64.5,
+          "y": 0.9267676767676768,
+          "visual": null
+        },
+        {
+          "frame": 5400,
+          "time": 223.3753195240194,
+          "stamp": 220,
+          "name": "MoeMoe Aye",
+          "text": "20000ကျပ် 1ဘူးယူ",
+          "quality": 88.5,
+          "y": 0.9267676767676768,
+          "visual": null
+        },
+        {
+          "frame": 5520,
+          "time": 228.33921551344204,
+          "stamp": 220,
+          "name": "MoeMoe Aye",
+          "text": "20000ကျပ် 1ဘူးယူ",
+          "quality": 83.5,
+          "y": 0.9267676767676768,
+          "visual": null
+        },
+        {
+          "frame": 5532,
+          "time": 228.83560511238431,
+          "stamp": 220,
+          "name": "MoeMoe Aye",
+          "text": "20000ကျပ် 1ဘူးယူ",
+          "quality": 79.5,
+          "y": 0.9267676767676768,
+          "visual": null
+        },
+        {
+          "frame": 5868,
+          "time": 242.73451388276774,
+          "stamp": 220,
+          "name": "MoeMoe Aye",
+          "text": "20000ကျပ် 1ဘူးယူ",
+          "quality": 91.0,
+          "y": 0.5391414141414141,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 11,
+      "name": "MoeMoe Aye",
+      "reference": "A16",
+      "quantity": null,
+      "status": "visual_conflict",
+      "observations": [
+        {
+          "frame": 3360,
+          "time": 138.9890877038343,
+          "stamp": 136,
+          "name": "MoeMoe Aye",
+          "text": "A16 1ခုယူ",
+          "quality": 60.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 4308,
+          "time": 178.20386602027324,
+          "stamp": 136,
+          "name": "MoeMoe Aye",
+          "text": "A16 1ခုယူ",
+          "quality": 90.5,
+          "y": 0.9301346801346801,
+          "visual": [
+            "A16",
+            190
+          ]
+        },
+        {
+          "frame": 4536,
+          "time": 187.6352684001763,
+          "stamp": 136,
+          "name": "MoeMoe Aye",
+          "text": "A16 190",
+          "quality": 87.5,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4548,
+          "time": 188.13165799911857,
+          "stamp": 136,
+          "name": "MoeMoe Aye",
+          "text": "A16 1ခုယူ",
+          "quality": 81.66666666666667,
+          "y": 0.7361111111111112,
+          "visual": null
+        },
+        {
+          "frame": 4608,
+          "time": 190.61360599382988,
+          "stamp": 136,
+          "name": "MoeMoe Aye",
+          "text": "A16 180",
+          "quality": 61.333333333333336,
+          "y": 0.7356902356902357,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 12,
+      "name": "Aye Thu Zar",
+      "reference": "A12",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 1332,
+          "time": 55.09924548259145,
+          "stamp": 54,
+          "name": "Aye Thu Zar",
+          "text": "A12 290",
+          "quality": 84.5,
+          "y": 0.9292929292929293,
+          "visual": null
+        },
+        {
+          "frame": 1416,
+          "time": 58.573972675187306,
+          "stamp": 54,
+          "name": "Aye Thu Zar",
+          "text": "A12 292",
+          "quality": 77.0,
+          "y": 0.9292929292929293,
+          "visual": [
+            "A12",
+            290
+          ]
+        },
+        {
+          "frame": 1536,
+          "time": 63.53786866460996,
+          "stamp": 54,
+          "name": "Aye Thu Zar",
+          "text": "A12 230",
+          "quality": 71.5,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 1716,
+          "time": 70.98371264874395,
+          "stamp": 54,
+          "name": "Aye Thu Zar",
+          "text": "A12 2ခုယူ",
+          "quality": 86.0,
+          "y": 0.3446969696969697,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 13,
+      "name": "MoeMoe Aye",
+      "reference": "B24",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 1836,
+          "time": 75.9476086381666,
+          "stamp": 62,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 83.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 2052,
+          "time": 84.88262141912737,
+          "stamp": 62,
+          "name": "MoeMoe Aye",
+          "text": "B24",
+          "quality": 91.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 14,
+      "name": "ye Thu Zar",
+      "reference": "B24",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 3348,
+          "time": 138.492698104892,
+          "stamp": 91,
+          "name": "ye Thu Zar",
+          "text": "B24",
+          "quality": 90.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        },
+        {
+          "frame": 3840,
+          "time": 158.8446716615249,
+          "stamp": 91,
+          "name": "ye Thu Zar",
+          "text": "B24",
+          "quality": 85.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 15,
+      "name": "Aye Thu Zar",
+      "reference": "B14",
+      "quantity": 1,
+      "status": "bare_code",
+      "observations": [
+        {
+          "frame": 5340,
+          "time": 220.89337152930807,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "B14",
+          "quality": 53.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        },
+        {
+          "frame": 5676,
+          "time": 234.7922802996915,
+          "stamp": 191,
+          "name": "Aye Thu Zar",
+          "text": "B14",
+          "quality": 90.75,
+          "y": 0.351010101010101,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 16,
+      "name": "MoeM",
+      "reference": "PRICE:9000",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 3312,
+          "time": 137.00352930806523,
+          "stamp": 119,
+          "name": "MoeM",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 47.5,
+          "y": 0.7335858585858586,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 17,
+      "name": "Aye Thu Sar",
+      "reference": "B24",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3420,
+          "time": 141.47103569854562,
+          "stamp": 91,
+          "name": "Aye Thu Sar",
+          "text": "B24",
+          "quality": 72.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 18,
+      "name": "Aye Thu Zar",
+      "reference": "B24",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3528,
+          "time": 145.93854208902601,
+          "stamp": 99,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 81.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 19,
+      "name": "Aye Thu",
+      "reference": "B24",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3540,
+          "time": 146.43493168796826,
+          "stamp": 91,
+          "name": "Aye Thu",
+          "text": "B24",
+          "quality": 93.66666666666667,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 20,
+      "name": "Aye Thu Zar",
+      "reference": "B24",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3612,
+          "time": 149.41326928162187,
+          "stamp": 271,
+          "name": "Aye Thu Zar",
+          "text": "B24",
+          "quality": 90.25,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 21,
+      "name": "Aye Thana",
+      "reference": "B24",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3672,
+          "time": 151.8952172763332,
+          "stamp": 91,
+          "name": "Aye Thana",
+          "text": "B24",
+          "quality": 65.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 22,
+      "name": "MoeMoe",
+      "reference": "PRICE:9000",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 3708,
+          "time": 153.38438607316,
+          "stamp": 119,
+          "name": "MoeMoe",
+          "text": "9000ကျပ်2ဘူးယူ",
+          "quality": 80.5,
+          "y": 0.734006734006734,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 23,
+      "name": "Aye Thu ar",
+      "reference": "B24",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3780,
+          "time": 156.36272366681357,
+          "stamp": 91,
+          "name": "Aye Thu ar",
+          "text": "B24",
+          "quality": 78.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 24,
+      "name": "Mo ye",
+      "reference": "A16",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3876,
+          "time": 160.3338404583517,
+          "stamp": 107,
+          "name": "Mo ye",
+          "text": "A16",
+          "quality": 72.66666666666667,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 25,
+      "name": "Aye Zar",
+      "reference": "B24",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 3912,
+          "time": 161.8230092551785,
+          "stamp": 91,
+          "name": "Aye Zar",
+          "text": "B24 4",
+          "quality": 84.33333333333333,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 26,
+      "name": "MoetaerAye",
+      "reference": "A16",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 3960,
+          "time": 163.80856765094757,
+          "stamp": 107,
+          "name": "MoetaerAye",
+          "text": "A16",
+          "quality": 48.0,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 27,
+      "name": "MoeMoe Aye",
+      "reference": "PRICE:9090",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 4332,
+          "time": 179.19664521815778,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "9090ကျပ်2ဘူးယူ",
+          "quality": 53.0,
+          "y": 0.7335858585858586,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 28,
+      "name": "MoeMoe Aye",
+      "reference": "PRICE:000",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 4524,
+          "time": 187.13887880123403,
+          "stamp": 119,
+          "name": "MoeMoe Aye",
+          "text": "000ကျပ်2ဘူးယူ",
+          "quality": 80.66666666666667,
+          "y": 0.5404040404040404,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 29,
+      "name": "Moe Aye",
+      "reference": "A16",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 4908,
+          "time": 203.02334596738652,
+          "stamp": 136,
+          "name": "Moe Aye",
+          "text": "A16 190",
+          "quality": 75.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 30,
+      "name": "MoeWie Aye",
+      "reference": "A16",
+      "quantity": null,
+      "status": "unresolved_quantity",
+      "observations": [
+        {
+          "frame": 4932,
+          "time": 204.01612516527106,
+          "stamp": 136,
+          "name": "MoeWie Aye",
+          "text": "A16 1ခုယူ",
+          "quality": 53.666666666666664,
+          "y": 0.3484848484848485,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 31,
+      "name": "Aye Thu Zar",
+      "reference": "D14",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 5388,
+          "time": 222.87892992507713,
+          "stamp": 194,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 88.75,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 32,
+      "name": "Aye Thu Zar",
+      "reference": "D14",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 5400,
+          "time": 223.3753195240194,
+          "stamp": 193,
+          "name": "Aye Thu Zar",
+          "text": "D14",
+          "quality": 86.25,
+          "y": 0.5416666666666666,
+          "visual": null
+        }
+      ]
+    },
+    {
+      "track": 33,
+      "name": "Aye T ar",
+      "reference": "D14",
+      "quantity": null,
+      "status": "insufficient_evidence",
+      "observations": [
+        {
+          "frame": 5796,
+          "time": 239.75617628911417,
+          "stamp": 191,
+          "name": "Aye T ar",
+          "text": "D14",
+          "quality": 83.0,
+          "y": 0.3472222222222222,
+          "visual": null
+        }
+      ]
+    }
+  ]
+}

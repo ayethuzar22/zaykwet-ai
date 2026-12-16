@@ -1,0 +1,84 @@
+{
+  "model": "freococo/myanmar_asr",
+  "duration": 26.47075,
+  "processing_seconds": 27.966827600001125,
+  "rtf": 1.0565181417225098,
+  "chunk_seconds": 12.0,
+  "overlap_seconds": 2.0,
+  "segments": [
+    {
+      "index": 0,
+      "start_sec": 0.0,
+      "end_sec": 12.0,
+      "text": "နော် သူ့ ရဲ့ ဈေး နှုန်း က ကျ တော့ သုံး ထောင့် ငါး ရာ ဖြစ် ပြီး တော့ ကွန်း မန့် မှာ ယူ လို့ တစ် လုံး တည်း ပဲ မန့် ခဲ့ ပေး ပါ နော် သဲ လေး လို့ ဘာ ဖြစ် ပစ္စည်း ခု ပြ ရ မယ် နော်",
+      "processing_seconds": 14.40700070001185,
+      "status": "ok"
+    },
+    {
+      "index": 1,
+      "start_sec": 10.0,
+      "end_sec": 22.0,
+      "text": "ဒါ က တော့ ရွက် ဆိတ် ထုတ် အ ပိုက် ဆံ အိတ် လေး ဖြစ် ပါ တယ် သူ့ ရဲ့ က တာ ဒါ နှစ် မျိုး လေး ရ မှာ တယ်",
+      "processing_seconds": 6.772905299992999,
+      "status": "ok"
+    },
+    {
+      "index": 2,
+      "start_sec": 20.0,
+      "end_sec": 26.47075,
+      "text": "ဘ ရောင်း ဘ ရောင်း နဲ့ အယ် ဒီ ဘ လက် နဲ့ ပေါ့ နော်",
+      "processing_seconds": 6.739908499992453,
+      "status": "ok"
+    }
+  ],
+  "transcript": "နော် သူ့ ရဲ့ ဈေး နှုန်း က ကျ တော့ သုံး ထောင့် ငါး ရာ ဖြစ် ပြီး တော့ ကွန်း မန့် မှာ ယူ လို့ တစ် လုံး တည်း ပဲ မန့် ခဲ့ ပေး ပါ နော် သဲ လေး လို့ ဘာ ဖြစ် ပစ္စည်း ခု ပြ ရ မယ် နော်\nဒါ က တော့ ရွက် ဆိတ် ထုတ် အ ပိုက် ဆံ အိတ် လေး ဖြစ် ပါ တယ် သူ့ ရဲ့ က တာ ဒါ နှစ် မျိုး လေး ရ မှာ တယ်\nဘ ရောင်း ဘ ရောင်း နဲ့ အယ် ဒီ ဘ လက် နဲ့ ပေါ့ နော်",
+  "entities": [
+    {
+      "type": "PRICE",
+      "value": 3500,
+      "raw_number": "သုံးထောင်ငါးရာ",
+      "evidence": "ဈေးနှုန်းကကျတော့သုံးထောင်ငါးရာ",
+      "start": 10,
+      "end": 40,
+      "status": "candidate",
+      "start_sec": 0.0,
+      "end_sec": 12.0,
+      "segment_index": 0,
+      "timestamp_precision": "chunk"
+    },
+    {
+      "type": "QUANTITY",
+      "value": 1,
+      "raw_number": "တစ်",
+      "evidence": "တစ်လုံး",
+      "start": 70,
+      "end": 77,
+      "status": "candidate",
+      "start_sec": 0.0,
+      "end_sec": 12.0,
+      "segment_index": 0,
+      "timestamp_precision": "chunk"
+    }
+  ],
+  "distinct_prices": [
+    3500
+  ],
+  "calibrated": false,
+  "evaluation": {
+    "scope": "distinct_prices",
+    "expected": [
+      3500,
+      35000
+    ],
+    "detected": [
+      3500
+    ],
+    "missing": [
+      35000
+    ],
+    "unexpected": [],
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+  }
+}
